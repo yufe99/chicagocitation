@@ -8,7 +8,7 @@ import { planAnswer, tierForCookies, usedQuota, consumeQuota, insertContact, ins
 import { googleConfig, startGoogle, callbackGoogle, me, logout } from "./auth.mjs";
 import { createCheckout, handleWebhook, customerTier } from "./pay.mjs";
 import { lookup } from "./metadata.mjs";
-import { buildSource, formatCitation } from "../lib/chicago.ts";
+import { formatCitation, ruleBasis } from "../lib/chicago.ts";
 
 function json(body, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(body), {
@@ -88,17 +88,35 @@ async function handle(request, env, ctx) {
       return errorBody("metadata_provider_error", 502);
     }
     await consumeQuota(db, email, new Date().toISOString().slice(0, 7));
-    const source = buildSource(metadata);
-    const formatted = formatCitation(source, { system: "notes_bibliography" });
+    // The engine formats what the lookup found: a first footnote and a
+    // bibliography entry, with the rule basis beside them.
+    const type =
+      metadata.type === "journal_article" || metadata.type === "webpage"
+        ? metadata.type
+        : "book";
+    const system = "notes_bibliography";
+    const edition = "17";
+    const source = {
+      source: metadata.doi || "",
+      author: (metadata.authors ?? []).join("; "),
+      title: metadata.title ?? "",
+      publisher: metadata.container ?? metadata.publisher ?? "",
+      place: "",
+      year: metadata.year != null ? String(metadata.year) : "",
+      volume: metadata.volume ?? "",
+      issue: metadata.issue ?? "",
+      pages: metadata.pages ?? "",
+      locator: "",
+    };
+    const formatted = formatCitation(source, type, system, edition);
     const missing = [];
     if (!metadata.title) missing.push("title");
     if (!metadata.authors?.length) missing.push("author");
-    const edition = 17;
     return json({
       metadata,
-      footnote: formatted.footnote,
+      footnote: formatted.note,
       bibliography: formatted.bibliography,
-      rule_basis: formatted.rule_basis,
+      rule_basis: ruleBasis(system, edition),
       edition,
       missing_fields: missing,
     });

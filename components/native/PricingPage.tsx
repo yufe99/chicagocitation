@@ -128,7 +128,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
 
   return (
     <>
-      <SiteHeader config={config} pathname={route.path} />
+      <SiteHeader config={config} currentPath={route.path} />
       <main id="main" className="cc-main">
         <div className="cc-container">
           <section className="cc-section" aria-labelledby="pricing-heading">
@@ -170,18 +170,17 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                       {strings.pricingStartFree}
                     </a>
                   ) : (
-                    <a
+                    // The site launches free first: a paid plan stays on the
+                    // page as "Coming soon" — nothing to buy today, so no
+                    // checkout control.
+                    <button
+                      type="button"
+                      disabled
                       className="cc-btn cc-btn--primary cc-btn--block"
-                      href={`/api/pay/checkout?plan=${plan.ctaPlan}`}
                       style={{ marginTop: "20px" }}
-                      data-shipsite-checkout
-                      data-product={plan.ctaPlan}
-                      data-shipsite-cta
-                      data-shipsite-moment="page"
-                      data-shipsite-offer={plan.offer ?? "standard"}
                     >
-                      {strings.pricingChoosePlan}
-                    </a>
+                      {strings.pricingComingSoon}
+                    </button>
                   )}
                 </article>
               ))}
@@ -191,7 +190,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
           {sections.filter((s) => s.id !== "opening").map((section) => (
             <section key={section.id} className="cc-section" aria-labelledby={`sec-${section.id}`}>
               <h2 id={`sec-${section.id}`} className="cc-prose-title">{section.title}</h2>
-              {section.body && <p className="cc-prose">{section.body}</p>}
+              {section.body && <p className="cc-prose">{renderCopy(section.body)}</p>}
               {section.items && <ItemList items={section.items} />}
               {section.table && (
                 <div className="cc-table-wrap">
@@ -239,7 +238,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
                         {item.question}
                       </button>
                     </h3>
-                    {openFaq === String(i) && <p className="cc-faq__a">{item.answer}</p>}
+                    {openFaq === String(i) && <p className="cc-faq__a">{renderCopy(item.answer)}</p>}
                   </div>
                 ))}
               </div>
@@ -250,4 +249,22 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
       <SiteFooter config={config} />
     </>
   );
+}
+
+
+function renderCopy(value: string) {
+  const text = String(value ?? "");
+  const chunks = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g);
+  return chunks.map((chunk, index) => {
+    const bold = /^\*\*([^*]+)\*\*$/.exec(chunk);
+    if (bold) return <strong key={index}>{bold[1]}</strong>;
+    const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(chunk);
+    if (!link) return chunk;
+    const label = link[1];
+    const href = link[2];
+    if (href.startsWith("https://")) {
+      return <a key={index} href={href} data-prose-link="" rel="nofollow noopener" target="_blank">{label}</a>;
+    }
+    return <a key={index} href={href} data-prose-link="">{label}</a>;
+  });
 }

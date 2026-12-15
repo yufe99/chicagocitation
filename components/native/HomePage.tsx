@@ -9,6 +9,7 @@ import {
   EDITIONS,
   SOURCE_TYPES,
   SYSTEMS,
+  emptyFields,
   formatCitation,
   ruleBasis,
   type ChicagoEdition,
@@ -23,7 +24,7 @@ type HomeSection = {
   title: string;
   body?: string;
   items?: { title: string; body: string }[];
-  steps?: string[];
+  steps?: { title: string; body: string }[];
   table?: {
     columns: string[];
     rows: { cells: string[]; observedAt?: string; sourceUrl?: string }[];
@@ -127,19 +128,22 @@ function SectionView({ section }: { section: HomeSection }) {
     <section className="cc-section" id={section.id}>
       <div className="cc-container">
         <h2>{section.title}</h2>
-        {section.body ? <p className="cc-lede">{section.body}</p> : null}
+        {section.body ? <p className="cc-lede">{renderCopy(section.body)}</p> : null}
         {section.items && section.items.length > 0 ? (
           section.items.map((item) => (
             <div key={item.title}>
               <h3>{item.title}</h3>
-              <p>{item.body}</p>
+              <p>{renderCopy(item.body)}</p>
             </div>
           ))
         ) : null}
         {section.steps && section.steps.length > 0 ? (
           <ol className="cc-prose">
             {section.steps.map((step) => (
-              <li key={step}>{step}</li>
+              <li key={step.title}>
+                <strong>{step.title}</strong>
+                {renderCopy(step.body)}
+              </li>
             ))}
           </ol>
         ) : null}
@@ -185,18 +189,17 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
     () => formatCitation(fields, sourceType, system, edition),
     [fields, sourceType, system, edition],
   );
-  const ready = result.missing.length === 0;
 
   function run(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (!ready) {
-      const first = result.missing[0];
-      if (first) {
-        document
-          .querySelector<HTMLInputElement>(`[data-tool-input="${first}"]`)
-          ?.focus();
-      }
-      return;
+    // A field the visitor has not supplied is marked "missing" in the sheet —
+    // the tool never guesses, so it formats what it has and points at the
+    // first field still to fill in.
+    const first = result.missing[0];
+    if (first) {
+      document
+        .querySelector<HTMLInputElement>(`[data-tool-input="${first}"]`)
+        ?.focus();
     }
     setStatus("working");
     window.setTimeout(() => setStatus("result"), 350);
@@ -207,7 +210,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
   }
 
   function clear() {
-    setFields(FIRST_RUN);
+    setFields(emptyFields());
     setStatus("idle");
   }
 
@@ -246,7 +249,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
 
   return (
     <>
-      <SiteHeader config={config} pathname={route.path} />
+      <SiteHeader config={config} currentPath={route.path} />
       <main id="main" className="cc-main">
         <section className="cc-tool" aria-labelledby="cc-tool-title">
           <div className="cc-container">
@@ -271,9 +274,12 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                       className="cc-select"
                       data-tool-input="source-type"
                       value={sourceType}
-                      onChange={(event) =>
-                        setSourceType(event.target.value as SourceType)
-                      }
+                      onChange={(event) => {
+                        setSourceType(event.target.value as SourceType);
+                        // A different source type asks for different fields;
+                        // stale ones would be guessed, so start clean.
+                        setFields(emptyFields());
+                      }}
                     >
                       {SOURCE_TYPES.map((type) => (
                         <option key={type.id} value={type.id}>
@@ -351,13 +357,10 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                     type="submit"
                     className="cc-btn cc-btn--primary primary"
                     data-jtbd-action="generate"
-                    aria-disabled={!ready ? "true" : undefined}
                   >
                     {status === "working"
                       ? strings.toolWork
-                      : ready
-                        ? strings.toolStart
-                        : strings.toolStartMissing}
+                      : strings.toolStart}
                   </button>
                   <button
                     type="button"
@@ -461,7 +464,7 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
                 {faq.map((item) => (
                   <details key={item.question} open>
                     <summary>{item.question}</summary>
-                    <p>{item.answer}</p>
+                    <p>{renderCopy(item.answer)}</p>
                   </details>
                 ))}
               </div>
@@ -491,4 +494,22 @@ export default function HomePage({ route, content, config }: NativeRouteProps) {
       <SiteFooter config={config} />
     </>
   );
+}
+
+
+function renderCopy(value: string) {
+  const text = String(value ?? "");
+  const chunks = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g);
+  return chunks.map((chunk, index) => {
+    const bold = /^\*\*([^*]+)\*\*$/.exec(chunk);
+    if (bold) return <strong key={index}>{bold[1]}</strong>;
+    const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(chunk);
+    if (!link) return chunk;
+    const label = link[1];
+    const href = link[2];
+    if (href.startsWith("https://")) {
+      return <a key={index} href={href} data-prose-link="" rel="nofollow noopener" target="_blank">{label}</a>;
+    }
+    return <a key={index} href={href} data-prose-link="">{label}</a>;
+  });
 }

@@ -89,7 +89,7 @@ export function Faq({
   );
 }
 
-export function ItemList({ items }: { items: any[] }) {
+export function ItemList({ items }: { items?: any[] }) {
   if (!items || items.length === 0) return null;
   return (
     <ul
@@ -106,7 +106,7 @@ export function ItemList({ items }: { items: any[] }) {
         ) : (
           <li key={i} style={{ display: "grid", gap: "2px" }}>
             <strong>{item.title}</strong>
-            {item.body ? <span>{item.body}</span> : null}
+            {item.body ? <span>{renderCopy(item.body)}</span> : null}
           </li>
         )
       )}
@@ -157,4 +157,22 @@ export function ContentSections({ sections }: { sections: any[] }) {
       <DataTable table={section.table} />
     </section>
   ));
+}
+
+
+function renderCopy(value: string) {
+  const text = String(value ?? "");
+  const chunks = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g);
+  return chunks.map((chunk, index) => {
+    const bold = /^\*\*([^*]+)\*\*$/.exec(chunk);
+    if (bold) return <strong key={index}>{bold[1]}</strong>;
+    const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(chunk);
+    if (!link) return chunk;
+    const label = link[1];
+    const href = link[2];
+    if (href.startsWith("https://")) {
+      return <a key={index} href={href} data-prose-link="" rel="nofollow noopener" target="_blank">{label}</a>;
+    }
+    return <a key={index} href={href} data-prose-link="">{label}</a>;
+  });
 }

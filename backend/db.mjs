@@ -96,6 +96,18 @@ export async function grantEntitlement(db, { email, tier, interval, amountUsd, e
     .run();
 }
 
+/** The order row for an external id, or null. */
+export async function orderFor(db, externalId) {
+  if (!db || !externalId) return null;
+  const { results } = await db
+    .prepare(
+      "SELECT * FROM orders WHERE external_id = ? ORDER BY created_at DESC LIMIT 1"
+    )
+    .bind(externalId)
+    .all();
+  return results[0] ?? null;
+}
+
 /** The tier a buyer's email is entitled to (a completed order or a live session). */
 export async function entitlementForEmail(db, email) {
   if (!email || !db) return null;

@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo } from "react";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import { ItemList } from "./PageParts";
 import type { NativeRouteProps } from "./registry";
 
 export default function CookiesPage({ route, content, config }: NativeRouteProps) {
@@ -41,21 +42,8 @@ export default function CookiesPage({ route, content, config }: NativeRouteProps
               <h2 id={`sec-${section.id}`} className="cc-prose-title">
                 {section.title}
               </h2>
-              {section.body && <p className="cc-prose">{section.body}</p>}
-              {section.items && (
-                <ul
-                  style={{
-                    margin: "12px 0 0",
-                    paddingInlineStart: "1.2em",
-                    display: "grid",
-                    gap: "6px",
-                  }}
-                >
-                  {section.items.map((item: any) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              )}
+              {section.body && <p className="cc-prose">{renderCopy(section.body)}</p>}
+              {section.items && <ItemList items={section.items} />}
             </section>
           ))}
 
@@ -76,4 +64,22 @@ export default function CookiesPage({ route, content, config }: NativeRouteProps
       <SiteFooter config={config} />
     </>
   );
+}
+
+
+function renderCopy(value: string) {
+  const text = String(value ?? "");
+  const chunks = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g);
+  return chunks.map((chunk, index) => {
+    const bold = /^\*\*([^*]+)\*\*$/.exec(chunk);
+    if (bold) return <strong key={index}>{bold[1]}</strong>;
+    const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(chunk);
+    if (!link) return chunk;
+    const label = link[1];
+    const href = link[2];
+    if (href.startsWith("https://")) {
+      return <a key={index} href={href} data-prose-link="" rel="nofollow noopener" target="_blank">{label}</a>;
+    }
+    return <a key={index} href={href} data-prose-link="">{label}</a>;
+  });
 }

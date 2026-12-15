@@ -13,13 +13,17 @@
 
 import { useEffect, useState } from "react";
 
+import { usePathname } from "next/navigation";
+
 import { uiStringsFor } from "@/lib/ui-strings";
 import type { SiteConfig } from "@/lib/site-config";
 
 export type SiteChromeProps = {
   config: SiteConfig;
-  /** The path of the page being shown, used for aria-current. */
-  pathname?: string;
+  /** The path of the page being shown, used for aria-current. A page may
+   * pass it, but the header works without it: it reads the current route
+   * itself, so aria-current never depends on the page. */
+  currentPath?: string;
 };
 
 function isCurrent(href: string, pathname: string | undefined): boolean {
@@ -37,10 +41,15 @@ function BrandMark({ config }: { config: SiteConfig }) {
   );
 }
 
-export function SiteHeader({ config, pathname }: SiteChromeProps) {
+export function SiteHeader({ config, currentPath }: SiteChromeProps) {
   const [open, setOpen] = useState(false);
   const nav = config.nav ?? [];
   const strings = uiStringsFor(config.language ?? "en");
+
+  // The header reads the current route itself, so aria-current works on
+  // every page even when the page passes no currentPath.
+  const routePathname = usePathname();
+  const pathname = currentPath ?? routePathname;
 
   // A drawer left open across a navigation would cover the page it opens.
   useEffect(() => {

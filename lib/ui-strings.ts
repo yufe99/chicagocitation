@@ -131,6 +131,7 @@ const primary = {
   pricingStartFree: "Start formatting free",
   pricingChoosePlan: "Choose this plan",
   pricingCheckoutPending: "Opening checkout…",
+  pricingComingSoon: "Coming soon",
 
   // ---- paywall and account ----
   paywallTitleResult: "You formatted a citation for free",

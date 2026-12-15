@@ -8,22 +8,6 @@
       "label": "Format a citation free",
       "href": "/",
       "primary": true
-    },
-    {
-      "label": "Buy Pro",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
-    },
-    {
-      "label": "Buy Pro+",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-plus",
-      "provider": "stripe"
     }
   ],
   "sections": [
