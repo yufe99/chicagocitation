@@ -1,0 +1,41 @@
+{
+  "title": "About Chicagocitation — Honest Chicago Citations",
+  "description": "Chicagocitation is an independent site that turns one source into a Chicago footnote and bibliography entry. Here is who runs it, how a citation is made, and what it does not do.",
+  "h1": "About Chicagocitation",
+  "heroText": "Chicagocitation is an independent site run by its owner for one job: turning a single source into a Chicago footnote and a Chicago bibliography entry that a student, researcher or editor can paste straight into their work.",
+  "ctas": [
+    {
+      "label": "Try the generator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "none",
+      "title": "Who runs this site",
+      "body": "Chicagocitation is an independent site run by its owner. It is not affiliated with, endorsed by or connected to The University of Chicago Press, which publishes The Chicago Manual of Style, or to any other publisher, university or citation tool named on this site."
+    },
+    {
+      "id": "none",
+      "title": "How a citation is made",
+      "body": "You describe one source and choose the Chicago system and edition you need. The formatting rules run in your browser on your own device, so the text you type stays on your machine. Where a source did not give a detail, the output marks it as missing rather than supplying a plausible value."
+    },
+    {
+      "id": "none",
+      "title": "What this site does not do",
+      "body": "It does not find sources for you, write your paper, generate APA or MLA references, or check whether a source supports a claim. It formats one source at a time on the free plan and does not check your arguments, your evidence or your deadlines."
+    },
+    {
+      "id": "none",
+      "title": "Why it exists",
+      "body": "Students and researchers repeatedly run into the same problem: a citation looks plausible but the punctuation, the edition or the system is wrong, and nobody catches it until it is graded. This site shows the rule behind every line it produces so a reader can check it rather than trust it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "About Chicagocitation",
+    "description": "Who runs Chicagocitation, how it makes a Chicago citation, and what it does not do."
+  }
+}

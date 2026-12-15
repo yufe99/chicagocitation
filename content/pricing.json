@@ -1,0 +1,235 @@
+{
+  "title": "Chicagocitation Pricing — Free, Pro and Pro+",
+  "description": "Pricing for Chicagocitation: a free Chicago citation generator in your browser, plus Pro at $7.99/month and Pro+ at $13.99/month for automatic metadata lookups.",
+  "h1": "Chicagocitation pricing",
+  "heroText": "The free Chicago citation generator stays free: format as many sources as you like in your browser, with no sign-up and no count. Pro and Pro+ add the part a browser cannot do on its own — fetching a source's metadata automatically by DOI, ISBN or URL, and turning a whole reference list into Chicago in one pass.",
+  "ctas": [
+    {
+      "label": "Format a citation free",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Buy Pro",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy Pro+",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-plus",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Five ways to pay: nothing, or one of four paid plans. Every paid plan renews automatically and can be cancelled from your account.",
+      "items": [
+        {
+          "title": "Free — $0",
+          "body": "The full generator in your browser: no sign-up, no daily count, no ads. One source at a time, and one reference list saved between visits. Automatic metadata lookups are not part of this plan."
+        },
+        {
+          "title": "Pro — $7.99 a month",
+          "body": "150 automatic metadata lookups every month by DOI, ISBN or URL, and up to 10 reference lists saved between visits. New customers pay $1.99 for the first month, then $7.99/mo."
+        },
+        {
+          "title": "Pro — $6.66/mo, billed $79.90 yearly",
+          "body": "The same 150 automatic metadata lookups every month and 10 saved reference lists, billed once a year. Two months free compared with paying monthly."
+        },
+        {
+          "title": "Pro+ — $13.99 a month",
+          "body": "300 automatic metadata lookups every month, up to 30 saved reference lists, and 20 batch conversions a month for turning a whole reference list into Chicago and exporting it as BibTeX or plain text."
+        },
+        {
+          "title": "Pro+ — $11.66/mo, billed $139.90 yearly",
+          "body": "The same 300 automatic lookups, 30 saved lists and 20 batch conversions a month, billed once a year. Two months free compared with paying monthly."
+        }
+      ],
+      "table": {
+        "caption": "Plan limits",
+        "columns": [
+          "Plan",
+          "Automatic metadata lookups per month",
+          "Saved reference lists",
+          "Batch conversions per month"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "0",
+              "1",
+              "0"
+            ],
+            "status": "working",
+            "recordKey": "plan-free",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "cells": [
+              "Pro — $7.99/mo",
+              "150",
+              "10",
+              "0"
+            ],
+            "status": "working",
+            "recordKey": "plan-pro",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "cells": [
+              "Pro — $6.66/mo, billed $79.90 yearly",
+              "150",
+              "10",
+              "0"
+            ],
+            "status": "working",
+            "recordKey": "plan-pro-annual",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "cells": [
+              "Pro+ — $13.99/mo",
+              "300",
+              "30",
+              "20"
+            ],
+            "status": "working",
+            "recordKey": "plan-pro-plus",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "cells": [
+              "Pro+ — $11.66/mo, billed $139.90 yearly",
+              "300",
+              "30",
+              "20"
+            ],
+            "status": "working",
+            "recordKey": "plan-pro-plus-annual",
+            "observedAt": "2026-12-15"
+          }
+        ],
+        "lastCheckedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "One row for each thing that differs. Everything not listed here works the same on every plan.",
+      "table": {
+        "caption": "Feature differences between plans",
+        "columns": [
+          "Feature",
+          "Free",
+          "Pro",
+          "Pro+"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Automatic metadata lookups per month",
+              "0",
+              "150",
+              "300"
+            ],
+            "status": "working",
+            "recordKey": "cmp-lookups",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "cells": [
+              "Saved reference lists",
+              "1",
+              "10",
+              "30"
+            ],
+            "status": "working",
+            "recordKey": "cmp-lists",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "cells": [
+              "Batch conversion of a whole reference list",
+              "No",
+              "No",
+              "20 a month"
+            ],
+            "status": "working",
+            "recordKey": "cmp-batch",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "cells": [
+              "Export as BibTeX or plain text",
+              "No",
+              "No",
+              "Yes"
+            ],
+            "status": "working",
+            "recordKey": "cmp-export",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "cells": [
+              "Manual formatting in your browser",
+              "No stated cap",
+              "No stated cap",
+              "No stated cap"
+            ],
+            "status": "working",
+            "recordKey": "cmp-manual",
+            "observedAt": "2026-12-15"
+          }
+        ],
+        "lastCheckedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "What you are charged, when it renews, and what happens if you cancel."
+    },
+    {
+      "id": "trust",
+      "title": "Secure checkout",
+      "body": "Payments are handled by a hosted checkout provider, and you can cancel any time from your account."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is charged today and what happens afterwards?",
+      "answer": "On Pro, new customers are charged $1.99 today for the first month, then $7.99 every month afterwards. Pro+ is $13.99 every month. The yearly plans charge $79.90 for Pro and $139.90 for Pro+ once a year, and renew at the same amount on the same date each year. The amount that renews is shown on the plan card before you pay."
+    },
+    {
+      "question": "Can I cancel at any time?",
+      "answer": "Yes. You can cancel from your account at any time, and cancelling stops the next renewal. You keep access to the plan until the end of the period you have already paid for, and no further charge is made after you cancel."
+    },
+    {
+      "question": "What is the refund policy?",
+      "answer": "If you cancel within seven days of a payment, we refund that payment in full. After seven days, a monthly plan is not refunded but stops at the end of the paid month, and a yearly plan is not refunded but stops at the end of the paid year. The full policy is on the refund page."
+    },
+    {
+      "question": "Do you offer a student price or a one-off purchase?",
+      "answer": "No. There is a free plan and the four paid plans above, and that is all. There is no student tier, no one-off credit pack and no lifetime price."
+    },
+    {
+      "question": "What counts as one automatic metadata lookup?",
+      "answer": "One lookup is one source fetched by DOI, ISBN or URL on our server and formatted under the rules you chose. The count resets at the start of each billing month. Typing a source's fields yourself in the browser does not count against it and has no stated cap on any plan."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Chicagocitation pricing",
+    "description": "Pricing for the Chicagocitation Chicago citation generator: a free plan plus Pro and Pro+ paid plans."
+  }
+}

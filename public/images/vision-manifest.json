@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-15T09:21:27.811Z",
+  "assets": {
+    "/images/pexels-books-stack-study.jpg": {
+      "path": "/images/pexels-books-stack-study.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A stack of books, notebooks, papers, and a pencil case rests on a wooden desk, with a spiral notebook on top.",
+      "subjectTags": [
+        "books",
+        "notebooks",
+        "desk",
+        "study",
+        "paperwork"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media",
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-15T09:20:59.544Z",
+      "sourceEtag": "f2168cb118359b85bcfef94ba61c95fe"
+    },
+    "/images/pexels-person-writing-notes.jpg": {
+      "path": "/images/pexels-person-writing-notes.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "A person in a tan jacket writes with a black pen in a notebook on a blue desk beside a keyboard, mouse, and computer monitor.",
+      "subjectTags": [
+        "person",
+        "writing",
+        "notebook",
+        "desk",
+        "keyboard",
+        "pen"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "decorative-texture",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-15T09:21:27.811Z",
+      "sourceEtag": "c82d70511185cc2a9d63a8aa7e0e9044"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-15T09:21:27.811Z"
+  }
+}

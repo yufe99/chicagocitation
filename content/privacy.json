@@ -1,0 +1,41 @@
+{
+  "title": "Privacy Policy – Chicagocitation",
+  "description": "What Chicagocitation collects: the text you type into the generator, your account email and checkout records. No advertising or tracking cookies.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains what Chicagocitation handles, why, and for how long. The short version: the text you type is formatted in your browser, and we keep only what we need to run the tool, take payment and answer your messages.",
+  "ctas": [
+    {
+      "label": "Try the generator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "none",
+      "title": "What we collect",
+      "body": "Three things: the source details you type into the generator, the email address on a paid account, and the records of your checkout and plan. We do not use advertising or tracking cookies, and we do not sell data."
+    },
+    {
+      "id": "none",
+      "title": "Where the work happens",
+      "body": "Manual formatting runs in your own browser, so what you type for a free citation is not uploaded to our server. An automatic metadata lookup, which is a paid feature, sends your DOI, ISBN or URL to our server so the source can be looked up, and the result comes back to be formatted there too."
+    },
+    {
+      "id": "none",
+      "title": "How long we keep it",
+      "body": "What you type is kept only for the request being processed and is not stored afterwards unless you save a reference list in your own browser. Account and checkout records are kept while your plan is active and for as long afterwards as needed for accounting and tax purposes. Messages you send us are kept until the matter is settled."
+    },
+    {
+      "id": "none",
+      "title": "Your choices",
+      "body": "You can ask what we hold about you, ask us to delete it, or cancel a plan at any time. Write to us and we will deal with the request. See the terms page for how billing and cancellations work."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy – Chicagocitation",
+    "description": "How Chicagocitation handles the data visitors give it."
+  }
+}

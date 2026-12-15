@@ -1,0 +1,197 @@
+{
+  "title": "Chicago Citation Generator Comparison — Chicagocitation",
+  "description": "A side-by-side comparison of Chicagocitation, Zotero, Scribbr and Citationsy for Chicago citations, with where each tool is the stronger choice.",
+  "h1": "Chicago Citation Generator Comparison",
+  "heroText": "Chicagocitation does one job: turn a single source into a Chicago footnote and a Chicago bibliography line, free, on your own device, with no sign-up. Zotero, Scribbr and Citationsy each do much more. This page says where each one is the better pick, so you choose on the facts rather than on a logo.",
+  "ctas": [
+    {
+      "label": "Open the free Chicago citation generator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See Chicagocitation pricing",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "where-rivals-win",
+      "title": "Where the other tools win",
+      "body": "Three tools built for research management all do more than Chicagocitation does. Here is what each one handles that a single-source Chicago formatter does not.",
+      "items": [
+        {
+          "title": "Zotero: research libraries, not single citations",
+          "body": "Zotero is free, open source and built to collect and organise research over a whole project. It creates references and bibliographies for any text editor, directly inside Word, LibreOffice and Google Docs, supports over 9,000 citation styles, and lets co-authors share a library. None of that is Chicagocitation's job: Chicagocitation formats one source at a time and keeps no library. ([Zotero](https://zotero.org/), read 15 Dec 2026)"
+        },
+        {
+          "title": "Scribbr: finding the source before citing it",
+          "body": "Scribbr's Autocite searches for your source by title, URL, DOI or ISBN and pulls the details in for you. It also exports to Bib(La)TeX and to Word, sorts, groups and filters a reference list, and keeps several separate bibliographies for several assignments. Its Chicago generator covers the Chicago 17th edition. ([Scribbr](https://www.scribbr.com/citation/generator/chicago), read 15 Dec 2026)"
+        },
+        {
+          "title": "Citationsy: the widest format and export range",
+          "body": "Citationsy lists over 10,000 referencing styles, and exports projects to EndNote, Refworks, BibTex, Word Doc, RTF and CSL-JSON. It can archive a snapshot of the webpage you are citing, cite books and papers by search, and offers iOS and Android apps and shared projects. ([Citationsy features](https://citationsy.com/features) and [Citationsy export](https://citationsy.com/features/export), read 15 Dec 2026)"
+        },
+        {
+          "title": "chicagocitationgenerator.com: the closest thing to a rival",
+          "body": "That site also formats Chicago footnotes and bibliography entries for websites, books, journal articles, news stories and videos, and it runs entirely as a static browser page. It is deliberately manual: it does not search ISBN, DOI, library or article databases, creates no account, and cannot save a bibliography across devices. Chicagocitation takes the same manual route on the free tier, and adds cloud metadata lookup on the paid tiers. ([chicagocitationgenerator.com](https://chicagocitationgenerator.com/), read 15 Dec 2026)"
+        }
+      ]
+    },
+    {
+      "id": "what-this-tool-does",
+      "title": "What Chicagocitation does",
+      "body": "Chicagocitation is narrower than every tool above, on purpose. It does the part that a Chicago citation example in your notes depends on, and stops there.",
+      "items": [
+        {
+          "title": "One source in, two pasteable lines out",
+          "body": "You give it one source, by URL, book title, ISBN, DOI or typed fields. It returns two lines you can paste: the footnote and the bibliography entry. Nothing else, no library, no collection, no project to manage."
+        },
+        {
+          "title": "Both Chicago systems, both editions",
+          "body": "Choose Chicago notes and bibliography or author-date, and the Chicago 17th edition or the 16th. In notes-bibliography the pair is the footnote plus the bibliography entry; in author-date the pair is the in-text citation plus the reference list entry. See the worked chicago citation example in each system on the free tool."
+        },
+        {
+          "title": "Free on your device, cloud on the paid tier",
+          "body": "The free result is formatted on your own device and that file is never uploaded. The paid tiers add automatic metadata lookup, which sends your input to the site's server. The distinction is spelled out in full on the pricing page."
+        },
+        {
+          "title": "Made for one source at a time",
+          "body": "A Chicago citation for websites, a chapter, an article with an unusual page range: give the details, take the lines, paste them. If a source needs several editors, a translated title and a locator, expect to adjust the wording before you submit it."
+        }
+      ]
+    },
+    {
+      "id": "decision-table",
+      "title": "Which tool to use",
+      "body": "Read across the row that matches the work you actually have to do.",
+      "table": {
+        "caption": "What each Chicago citation tool is built for",
+        "columns": [
+          "Tool",
+          "Source lookup",
+          "Chicago systems and editions",
+          "What it produces",
+          "Where your work stays"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Chicagocitation",
+              "Automatic on paid tiers; typed fields on the free tier",
+              "Notes-bibliography and author-date; 16th and 17th editions",
+              "One footnote and one bibliography entry, or one in-text citation and one reference list entry",
+              "On your device on the free tier; sent to the site's server for automatic metadata on paid tiers"
+            ],
+            "status": "working",
+            "recordKey": "chicagocitation-row",
+            "observedAt": "2026-12-15"
+          },
+          {
+            "cells": [
+              "Zotero",
+              "Senses pages you browse; manual entry; connectors",
+              "Over 9,000 citation styles",
+              "A reference list plus a stored library, inserted into Word, LibreOffice and Google Docs",
+              "On your device, with optional sync to an account"
+            ],
+            "status": "working",
+            "recordKey": "zotero-row",
+            "evidenceRefs": [
+              "ev_056"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://zotero.org/"
+          },
+          {
+            "cells": [
+              "Scribbr",
+              "Autocite by title, URL, DOI or ISBN",
+              "Chicago notes and bibliography and author-date; Chicago 17th edition",
+              "A reference list, exportable to Bib(La)TeX and Word, with sorting, grouping and multiple lists",
+              "In a Scribbr account, saved automatically"
+            ],
+            "status": "working",
+            "recordKey": "scribbr-row",
+            "evidenceRefs": [
+              "ev_055"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.scribbr.com/citation/generator/chicago"
+          },
+          {
+            "cells": [
+              "Citationsy",
+              "Searches books and papers; archives a snapshot of a page",
+              "Over 10,000 referencing styles",
+              "A project exportable to EndNote, Refworks, BibTex, Word Doc, RTF and CSL-JSON",
+              "In an account, with mobile apps and shared projects"
+            ],
+            "status": "working",
+            "recordKey": "citationsy-row",
+            "evidenceRefs": [
+              "ev_057",
+              "ev_059"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://citationsy.com/features/export"
+          },
+          {
+            "cells": [
+              "chicagocitationgenerator.com",
+              "Manual only; no ISBN, DOI, library or article database search",
+              "Notes-bibliography and author-date",
+              "A footnote plus a bibliography entry, or an in-text citation plus a reference list entry",
+              "In your browser, with no account and no saved bibliography"
+            ],
+            "status": "working",
+            "recordKey": "ccg-row",
+            "evidenceRefs": [
+              "ev_060"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://chicagocitationgenerator.com/"
+          }
+        ],
+        "lastCheckedAt": "2026-12-15"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to use Chicagocitation?",
+      "answer": "No. The free tool runs on your own device with no sign-up, no payment and no daily count. You get the full formatting result straight away. An account comes only with a paid plan, which exists to add automatic metadata lookup."
+    },
+    {
+      "question": "Can Chicagocitation replace a reference manager for a whole dissertation?",
+      "answer": "No, and it is not meant to. It formats one source at a time and keeps no library, so it will not hold a dissertation's worth of records, sync them across devices, or insert citations into a Word document. For that scale, [Zotero](https://zotero.org/) is the tool built for it."
+    },
+    {
+      "question": "Which tool should I use if my class wants Chicago 17th edition with notes and bibliography?",
+      "answer": "Chicagocitation handles the Chicago 17th edition in both notes-bibliography and author-date, and shows the footnote and the bibliography entry side by side so you cannot paste one into the wrong place. [Scribbr's Chicago generator](https://www.scribbr.com/citation/generator/chicago) covers the same 17th edition and adds automatic source search, if finding the source is the harder half of your task."
+    },
+    {
+      "question": "Does Chicagocitation export BibTeX or a Word document?",
+      "answer": "Not yet. It gives you two pasteable lines, a footnote and a bibliography entry, which you paste into your document yourself. A chicago bibtex export, or a formatted Word file, is what [Scribbr](https://www.scribbr.com/citation/generator/chicago) and [Citationsy](https://citationsy.com/features/export) both provide today."
+    },
+    {
+      "question": "Which tool should I pick if I have to cite a website with no publication date?",
+      "answer": "Any of them will show you a missing date rather than invent one, which is the part that matters. Chicagocitation lets you type the fields you verified and leave the rest blank; [chicagocitationgenerator.com](https://chicagocitationgenerator.com/) takes the same manual approach and adds an access-date toggle for source types where that detail commonly comes up."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Chicago Citation Generator Comparison",
+    "description": "A side-by-side comparison of Chicagocitation, Zotero, Scribbr and Citationsy for Chicago citations, with where each tool is the stronger choice.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chicagocitation"
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Chicagocitation"
+    }
+  }
+}

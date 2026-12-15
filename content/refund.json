@@ -1,0 +1,76 @@
+{
+  "title": "Refunds — Chicagocitation",
+  "description": "How refunds work on Chicagocitation's paid Chicago citation plans, how to request one, and what happens to your metadata lookups after.",
+  "h1": "Refund policy",
+  "heroText": "If a paid plan of Chicagocitation is not what you expected, you can ask for a refund. This page says how long you have, how to request it, and what happens to your plan afterwards.",
+  "ctas": [
+    {
+      "label": "See Chicagocitation pricing",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-request-a-refund",
+      "title": "How to request a refund",
+      "body": "Write through the form on the contact page and say which plan you bought and when. Refunds are issued to the original payment method.",
+      "steps": [
+        {
+          "title": "Send us the plan and the date",
+          "body": "Tell us which plan you are on and the date you bought it. The pricing page lists what each plan costs, and that is what the request is checked against."
+        },
+        {
+          "title": "We confirm and refund",
+          "body": "We check the purchase against the plan on the pricing page and refund to the card you paid with. You will hear back once it has been done."
+        },
+        {
+          "title": "Your plan state afterwards",
+          "body": "If the refund is for the current period, the paid metadata lookups stop with it and the free device path is all that is left for that month."
+        }
+      ]
+    },
+    {
+      "id": "what-a-refund-covers",
+      "title": "What a refund covers",
+      "body": "The rules differ by how long you have had the plan, and they are set out here in full.",
+      "items": [
+        {
+          "title": "Within 7 days of the first payment",
+          "body": "Ask for a refund and the purchase is refunded in full. This applies to a new paid plan, including the first-month offer price."
+        },
+        {
+          "title": "After the first 7 days",
+          "body": "The plan is not refunded, but it stays active until the end of the period you have paid for, and you keep what is left of that period's paid metadata lookups."
+        },
+        {
+          "title": "Yearly plans",
+          "body": "A yearly plan is treated as one paid period. Within 7 days of the first payment you can ask for a full refund; after that the plan runs to the end of the year you bought."
+        },
+        {
+          "title": "Renewals",
+          "body": "Each renewal is a new payment, and the same 7-day window applies from the date of that renewal."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I get a refund if I have already used the paid metadata lookups?",
+      "answer": "Yes, if you ask within 7 days of your first payment. After that window the plan is not refunded, but it keeps working until the end of the period you have already paid for."
+    },
+    {
+      "question": "What happens to my account if I am refunded?",
+      "answer": "The paid metadata lookups stop with the refunded period, and the plan returns to the free device path for the rest of that month. The site and your saved citation work are not affected."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund policy — Chicagocitation",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chicagocitation"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Terms of Use – Chicagocitation",
+  "description": "Terms for using Chicagocitation: what the tool does and does not guarantee, how plans renew, when charges happen, and how to cancel or get a refund.",
+  "h1": "Terms of Use",
+  "heroText": "These terms cover your use of Chicagocitation and any paid plan you buy. Read the sections below before you pay: what is charged today, what renews afterwards and how to stop it are all set out here.",
+  "ctas": [
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "none",
+      "title": "What Chicagocitation does",
+      "body": "The generator formats a source you describe into a Chicago footnote and a Chicago bibliography entry under the system and edition you choose, following the published Chicago citation guidance. We do not check that a source supports a claim, and we do not guarantee any particular grade, result or editorial outcome. Output should be checked against your own sources before you submit it."
+    },
+    {
+      "id": "none",
+      "title": "Independent site",
+      "body": "Chicagocitation is an independent site run by its owner. It is not affiliated with, endorsed by or connected to The University of Chicago Press, to Scribbr, to Citationsy, to Zotero, or to any other company or product named on this site, and those names are used only to describe what they are."
+    },
+    {
+      "id": "none",
+      "title": "Plans, charges and renewal",
+      "body": "The Free plan costs nothing. Pro costs $7.99 a month or $79.90 a year, and Pro+ costs $13.99 a month or $139.90 a year. New Pro customers pay $1.99 for the first month and $7.99 every month after that. The amount that renews is shown on the plan card before you pay, the renewal happens on the same date each period, and the yearly amount is charged once a year at $79.90 or $139.90."
+    },
+    {
+      "id": "none",
+      "title": "Cancellation and refunds",
+      "body": "You can cancel from your account at any time, and cancelling stops the next renewal with no further charge. Access continues to the end of the period you have already paid for. If you cancel within seven days of a payment, that payment is refunded in full; after seven days a monthly plan runs to the end of the paid month and a yearly plan to the end of the paid year. The full terms are on the refund page, and tax on your purchase is shown on the hosted checkout page."
+    },
+    {
+      "id": "none",
+      "title": "Acceptable use",
+      "body": "Do not use the generator to misrepresent authorship, to submit work as your own that is not yours, or to overload the service in a way that affects other visitors. We may restrict access where a plan's monthly allowance is being used to resell lookups."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Use – Chicagocitation",
+    "description": "Terms of use for Chicagocitation, including billing, renewal, cancellation and refunds."
+  }
+}

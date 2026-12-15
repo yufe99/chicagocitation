@@ -1,0 +1,36 @@
+{
+  "title": "Contact Chicagocitation — Report a Wrong Citation",
+  "description": "Found a wrong citation, a missing feature, or a billing question? Write to Chicagocitation through the form on this page and say what you entered and what you expected.",
+  "h1": "Contact Chicagocitation",
+  "heroText": "If a citation came out wrong, a feature you need is missing, or a plan charged something you did not expect, write to us through the form on this page. Include the details below and the message can be acted on rather than guessed at.",
+  "ctas": [
+    {
+      "label": "Open the generator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "none",
+      "title": "What to write about",
+      "body": "A result that looks wrong, a feature that is missing, a question about a paid plan or a charge, or a request about your data. All of these reach the same person."
+    },
+    {
+      "id": "none",
+      "title": "What to include",
+      "body": "For a wrong result, give the source you entered, the system and edition you chose, and the output you expected. For a billing question, give the plan and the date of the charge. For a data request, give the email address on the account. Without these, the answer usually needs another round of questions."
+    },
+    {
+      "id": "none",
+      "title": "What we cannot help with",
+      "body": "We cannot look up your source for you, write or edit your paper, decide which argument is right, or answer questions about The Chicago Manual of Style itself. We also cannot restore a reference list that was never saved in a browser profile."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact Chicagocitation",
+    "description": "How to report a wrong citation, request a feature or ask about a charge at Chicagocitation."
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "title": "Chicagocitation — Free Chicago Citation Generator, No Sign-Up",
+  "description": "Free Chicago citation generator that turns one source into a pasteable footnote and bibliography entry. Chicago 16th and 17th edition, notes-bibliography and author-date. Runs in your browser.",
+  "h1": "Chicago Citation Generator",
+  "heroText": "Enter one source — a book, journal article, or webpage — and Chicagocitation turns it into two lines you can paste: a Chicago footnote and a Chicago bibliography entry, in notes-bibliography or author-date style. The free tool runs entirely in your browser, so no sign-up is needed and nothing you type is uploaded.",
+  "ctas": [
+    {
+      "label": "Build my citation",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See what Pro adds",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer-first",
+      "title": "A Chicago citation you can paste without editing it",
+      "body": "Every citation follows one of two Chicago systems, and mixing them is the most common reason a bibliography gets marked down. The generator asks which one you need and formats the entry to match, showing the rule behind each line and the edition it applies to.",
+      "items": [
+        {
+          "title": "No account, no limit",
+          "body": "The free generator has no sign-up, no daily count and no ads. Use it as often as you need."
+        },
+        {
+          "title": "Runs on your device",
+          "body": "Formatting happens in your browser. The text you type is never uploaded to our server."
+        },
+        {
+          "title": "Missing fields stay missing",
+          "body": "A field the source never provided is marked as missing rather than filled with a guess."
+        }
+      ],
+      "steps": [
+        {
+          "title": "Describe one source",
+          "body": "Type the author, title, publisher or journal, year, and the pages or volume and issue number you have. Leave a field blank if the source did not give it."
+        },
+        {
+          "title": "Pick the system and edition",
+          "body": "Choose notes-bibliography or author-date, and Chicago 16th or 17th edition. The output follows the official Chicago citation guidance for that combination."
+        },
+        {
+          "title": "Copy both lines",
+          "body": "You get a Chicago footnote numbered line and a Chicago bibliography entry, each labelled with the rule it follows and the edition it applies to."
+        }
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "title": "Two Chicago systems, one generator",
+      "body": "Chicago style has two documentation systems. The official Chicago citation guidance sets out the note and bibliography form and the author-date form separately, and a source is cited differently under each. Pick the one your course or journal requires before you format.",
+      "table": {
+        "caption": "How the same source is cited under each Chicago system",
+        "columns": [
+          "Source type",
+          "Notes-bibliography (Chicago footnote and bibliography)",
+          "Author-date (Chicago author-date citation)"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Book",
+              "1. Author Last, First, *Title of Book* (City: Publisher, Year), page.",
+              "Last, First. Year. *Title of Book*. City: Publisher."
+            ],
+            "status": "working",
+            "recordKey": "nb-book",
+            "evidenceRefs": [
+              "ev_027"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html"
+          },
+          {
+            "cells": [
+              "Journal article",
+              "2. Author Last, First, \"Title of Article,\" *Journal Name* vol, no. Issue (Year): pages.",
+              "Last, First. Year. \"Title of Article.\" *Journal Name* vol. Issue: pages."
+            ],
+            "status": "working",
+            "recordKey": "nb-journal",
+            "evidenceRefs": [
+              "ev_027"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-1.html"
+          },
+          {
+            "cells": [
+              "Web page",
+              "3. Author, \"Title of Page,\" Month Day, Year, URL.",
+              "Last, First. Year. \"Title of Page.\" Month Day, Year. URL."
+            ],
+            "status": "working",
+            "recordKey": "nb-web",
+            "evidenceRefs": [
+              "ev_026"
+            ],
+            "observedAt": "2026-12-15",
+            "sourceUrl": "https://www.chicagomanualofstyle.org/tools_citationguide.html"
+          }
+        ],
+        "lastCheckedAt": "2026-12-15"
+      }
+    },
+    {
+      "id": "examples",
+      "title": "Worked examples: a book and a journal article",
+      "body": "These are the fields the generator formats and the two lines it returns for each. Both follow the Chicago 16th edition rules for notes-bibliography.",
+      "items": [
+        {
+          "title": "A book",
+          "body": "Fill in: Jane Austen, *Pride and Prejudice*, T. Egerton, 1813, pages 1–12. The Chicago citation for books comes back as the note \"1. Austen, Jane, *Pride and Prejudice* (London: T. Egerton, 1813), 3.\" and the bibliography entry \"Austen, Jane. *Pride and Prejudice*. London: T. Egerton, 1813.\""
+        },
+        {
+          "title": "A journal article",
+          "body": "Fill in: Maria Hernandez, \"Coral Bleaching in the Caribbean,\" *Journal of Marine Studies* 12, no. 3 (2021): 45–58. The Chicago citation for journals comes back as the note \"2. Hernandez, Maria, \"Coral Bleaching in the Caribbean,\" *Journal of Marine Studies* 12, no. 3 (2021): 47.\" and the bibliography entry \"Hernandez, Maria. \"Coral Bleaching in the Caribbean.\" *Journal of Marine Studies* 12, no. 3 (2021): 45–58.\""
+        },
+        {
+          "title": "In-text citation",
+          "body": "Under the author-date system the same journal article becomes (Hernandez 2021, 47) in the text, with the bibliography entry listed under Hernandez. Choose author-date in the generator when that is what your paper needs."
+        }
+      ],
+      "image": {
+        "src": "/images/pexels-books-stack-study.jpg",
+        "alt": "Stack of books on a desk beside a notebook",
+        "credit": "Pexels",
+        "sourceUrl": "https://www.pexels.com/"
+      }
+    },
+    {
+      "id": "limitations",
+      "title": "What the free generator does and does not do",
+      "body": "The free generator formats what you type. It does not go and look up a source for you, and it never invents a field that the source did not supply.",
+      "items": [
+        {
+          "title": "No automatic lookup on the free tier",
+          "body": "Automatic metadata lookup by DOI, ISBN or URL is a paid feature, because each lookup runs on our server. You can still paste a DOI into the same field and type the details beside it."
+        },
+        {
+          "title": "One source at a time",
+          "body": "The free tool formats a single entry. Converting a whole reference list and exporting it as BibTeX sits in the Pro+ plan."
+        },
+        {
+          "title": "Not a style checker",
+          "body": "The output follows Chicago rules for the system and edition you choose. It does not judge whether a source is worth citing, and it does not check a paper for other issues."
+        }
+      ],
+      "image": {
+        "src": "/images/pexels-person-writing-notes.jpg",
+        "alt": "Person writing notes in a notebook at a desk",
+        "credit": "Pexels",
+        "sourceUrl": "https://www.pexels.com/"
+      }
+    },
+    {
+      "id": "start-citation",
+      "title": "Make your first citation now",
+      "body": "Type one source, copy two lines, and paste them into your bibliography.",
+      "items": [
+        {
+          "title": "Free, in your browser, no sign-up",
+          "body": "The generator is on this page, above these sections."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the Chicago citation generator really free to use?",
+      "answer": "Yes. The generator runs in your browser with no sign-up, no daily count and no advertising. You can format as many sources as you need at no cost. Automatic metadata lookup and batch conversion are paid features."
+    },
+    {
+      "question": "Which Chicago edition should I choose?",
+      "answer": "Chicago 16th edition and Chicago 17th edition are both supported in the generator. Choose the edition your instructor or journal asks for; if they have not said, 17th edition is the current edition."
+    },
+    {
+      "question": "Should I use notes-bibliography or author-date?",
+      "answer": "Notes-bibliography puts the citation in a Chicago footnote and keeps a bibliography entry at the end. Author-date puts a parenthetical citation in the text, such as (Hernandez 2021, 47). Follow whichever your course or journal requires; the official Chicago guidance describes both."
+    },
+    {
+      "question": "What happens if I do not know every field?",
+      "answer": "Leave the field blank. The generator marks the missing field as missing rather than filling in a plausible value, so you can see exactly which details you still need to look up."
+    },
+    {
+      "question": "How do I cite a book versus a journal article?",
+      "answer": "A book needs its publisher and place of publication; a journal article needs the journal name, volume, issue number and page range. The generator asks for the fields that apply to the source type you describe, so a chicago citation for books and a chicago citation for journals are not formatted by the same rule set."
+    },
+    {
+      "question": "Can the generator fetch details from a DOI or ISBN?",
+      "answer": "Automatic lookup by DOI, ISBN or URL is part of the paid Pro and Pro+ plans, where each lookup runs on our server. On the free tier you type the fields yourself and the formatting is still free."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Chicagocitation",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any",
+    "description": "Free Chicago citation generator that formats one source into a Chicago footnote and a Chicago bibliography entry, in notes-bibliography or author-date style, for Chicago 16th and 17th edition.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+}

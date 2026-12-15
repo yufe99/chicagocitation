@@ -1,0 +1,1586 @@
+{
+  "title": "Free Chicago Citation Generator – No Sign-Up",
+  "description": "Honest Chicago citations in your browser: both systems, 16th or 17th edition, missing fields marked, rule basis shown. Free, no sign-up.",
+  "brandName": "Chicagocitation",
+  "domain": "chicagocitation.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Chicagocitation — Free Chicago Citation Generator, No Sign-Up",
+    "description": "Free Chicago citation generator that turns one source into a pasteable footnote and bibliography entry. Chicago 16th and 17th edition, notes-bibliography and author-date. Runs in your browser.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Citation generator",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "1246f96817d02d72550fad5dec2d08e5517043ac9e68224a1012de399e320670",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:cb996c093b04130752ea89377daa0243a75e65192b6121600017245a6ce7021f",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-15"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Chicagocitation Pricing — Free, Pro and Pro+",
+    "description": "Pricing for Chicagocitation: a free Chicago citation generator in your browser, plus Pro at $7.99/month and Pro+ at $13.99/month for automatic metadata lookups.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "2910ddc32453a22e899fe213897402b061c770783e44e4baef5622d5e9e5b9d2",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:f3c762eea0127b459dc8e4df84f1ec1abe20f1bdc91d483b0f723135670ae7c8",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-15"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "About Chicagocitation — Honest Chicago Citations",
+    "description": "Chicagocitation is an independent site that turns one source into a Chicago footnote and bibliography entry. Here is who runs it, how a citation is made, and what it does not do.",
+    "index": true,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "4d793f7e5901dd67af486fba3436b57e284137b2f92552a0e3298b73b93c6bd2",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:ec2949d4765a4ac909b141812ef433aee1fe438424d08a2263495dd83dd27368",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-15"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Chicagocitation — Report a Wrong Citation",
+    "description": "Found a wrong citation, a missing feature, or a billing question? Write to Chicagocitation through the form on this page and say what you entered and what you expected.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "6cfa6c6405a84f7541f0066d050a4af00e54cb143d1b6b7d73c0249870de9d58",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:112472bb2f7f6e3542c4f3ee0999775c63e3d8178ea5fa66646820f666cfd47a",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-15"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy – Chicagocitation",
+    "description": "What Chicagocitation collects: the text you type into the generator, your account email and checkout records. No advertising or tracking cookies.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c9268e69c867eabb49a2797c99457db087f31c7c2e304fbc359017b00bb242f5",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:d0a75f5a99cf6124ce3e6e3b1a7477c18e21a02db57325b4167679a2fb933f70",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-15"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Use – Chicagocitation",
+    "description": "Terms for using Chicagocitation: what the tool does and does not guarantee, how plans renew, when charges happen, and how to cancel or get a refund.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c9268e69c867eabb49a2797c99457db087f31c7c2e304fbc359017b00bb242f5",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:0275c3d0becdc6db58ef64c19d840163aee51c6583c2af96f915a66bdbaac0f0",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-15"
+  },
+  {
+    "path": "/chicago-citation-generator-comparison/",
+    "contentKey": "chicago-citation-generator-comparison",
+    "title": "Chicago Citation Generator Comparison — Chicagocitation",
+    "description": "A side-by-side comparison of Chicagocitation, Zotero, Scribbr and Citationsy for Chicago citations, with where each tool is the stronger choice.",
+    "index": false,
+    "canonical": "/chicago-citation-generator-comparison/",
+    "navLabel": "Comparison",
+    "role": "compare",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/chicago-citation-generator-comparison/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "60ddc9ed524d594b9fa974d8a6a40329c1faade28050bd74ae4e5601ba2150a4",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:e3b02771d730f73d14c4595a8f298d862db22a430ab47057d927fe05cb83b914",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-15"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookies — Chicagocitation",
+    "description": "How Chicagocitation uses cookies and analytics, what each one does, and how to change your consent in your browser.",
+    "index": true,
+    "canonical": "/cookies/",
+    "navLabel": "Cookies — Chicagocitation",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "f930cd6b5c5181e5bec603cebf4bebe94e8b4abfe84da1ebf4c3ca766da24886",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:8eb84e963fb1f6344ee6ebeb4a301b233105700df5ec069bbf92dc5e7ed175c5",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-15"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refunds — Chicagocitation",
+    "description": "How refunds work on Chicagocitation's paid Chicago citation plans, how to request one, and what happens to your metadata lookups after.",
+    "index": true,
+    "canonical": "/refund/",
+    "navLabel": "Refunds — Chicagocitation",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/refund/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e48ac53710a7e0c8d6da72975d8c10e6c2cf5276e6a23c0a78ceadfcc6352085",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:6cdb3f036bce51a89eca28477405fd5d7b574726458c89390cea1e2b43e33426",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-15"
+  }
+],
+  "nav": [
+  {
+    "label": "Citation generator",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  },
+  {
+    "label": "Comparison",
+    "href": "/chicago-citation-generator-comparison/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#f2f4f3",
+  "surface": "#ffffff",
+  "text": "#17201f",
+  "accent": "#b3402a",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "answer-first",
+    "how-it-works",
+    "examples",
+    "limitations",
+    "start-citation",
+    "faq"
+  ],
+  "density": "compact",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.32,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 78,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#f2f4f3",
+    "surface": "#ffffff",
+    "text": "#17201f",
+    "accent": "#b3402a",
+    "secondary": "#2f6b5e",
+    "gradient": {
+      "angle": 165,
+      "from": "#eadedb",
+      "to": "#dfbeb7"
+    },
+    "font": "'Hanken Grotesk', 'Helvetica Neue', Arial, sans-serif",
+    "headingFont": "Newsreader, Georgia, 'Times New Roman', serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "tool": "",
+    "cards": "",
+    "table": "",
+    "faq": "",
+    "footer": "",
+    "prose": "",
+    "input": "Text input: white fill #ffffff, 1px #7d8a87 border (≥3:1 aga",
+    "select": "Select (dropdown): appearance:none, white fill #ffffff, 1px",
+    "slider": "Slider: a 6px track in #d7dddb with 3px corners, the travell",
+    "primary": "Primary button: one solid vermilion #b3402a fill, white labe",
+    "secondary": "Secondary button: transparent fill, 2px #b3402a border, verm"
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.9,
+      "group": 1.1,
+      "section": 1.35
+    },
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.6,
+      "distance": 0.6,
+      "ease": "cubic-bezier(0.2, 0, 0.1, 1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "One source. Two lines. Every rule shown.",
+    "lede": "Turn one source into a Chicago footnote and bibliography entry you can paste, with the rule behind each line printed beside it."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 12,
+            "children": [
+              {
+                "type": "hero",
+                "source": "answer-first",
+                "emphasis": "lead"
+              },
+              {
+                "type": "tool",
+                "variant": "one bounded proof-sheet frame: the source field and the sour",
+                "capability": "chicago-citation-formatter"
+              },
+              {
+                "type": "prose",
+                "variant": "the short answer under the tool, in the reading measure",
+                "source": "answer-first"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "prose",
+                "source": "how-it-works"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "table",
+                "variant": "the two-system comparison, set as a real table with a captio",
+                "source": "how-it-works"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "prose",
+        "variant": "the worked examples: the two fields and the two lines they r",
+        "source": "examples"
+      },
+      {
+        "type": "prose",
+        "source": "limitations"
+      },
+      {
+        "type": "actions",
+        "variant": "one closing action in the tool's own verb, pointing back at",
+        "source": "start-citation"
+      },
+      {
+        "type": "group",
+        "span": 8,
+        "children": [
+          {
+            "type": "faq",
+            "source": "faq"
+          }
+        ]
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "opening",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "cards",
+                  "variant": "the plan column set: three cards side by side on a desktop s",
+                  "source": "plans"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "variant": "one feature-difference table, rows grouped under small headi",
+          "source": "comparison"
+        },
+        {
+          "type": "group",
+          "span": 8,
+          "children": [
+            {
+              "type": "faq",
+              "source": "faq"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "trust"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "opening",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "prose",
+                  "source": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "the copy's own link back to the generator",
+          "source": "opening"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "opening",
+                  "emphasis": "lead"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "none"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/chicago-citation-generator-comparison/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "opening",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "prose",
+                  "source": "where-rivals-win"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-this-tool-does"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "variant": "the decision table: one row per tool, one column per decidin",
+          "source": "decision-table"
+        },
+        {
+          "type": "group",
+          "span": 8,
+          "children": [
+            {
+              "type": "faq",
+              "source": "faq"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "none",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "none",
+                  "emphasis": "lead"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-this-site-stores",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "prose",
+                  "source": "how-to-control-cookies"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/refund/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 8,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "how-to-request-a-refund",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "prose",
+                  "source": "what-a-refund-covers"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "hero",
+                  "source": "answer-first",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "tool",
+                  "variant": "one bounded proof-sheet frame: the source field and the sour",
+                  "capability": "chicago-citation-formatter"
+                },
+                {
+                  "type": "prose",
+                  "variant": "the short answer under the tool, in the reading measure",
+                  "source": "answer-first"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "the two-system comparison, set as a real table with a captio",
+                  "source": "how-it-works"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "variant": "the worked examples: the two fields and the two lines they r",
+          "source": "examples"
+        },
+        {
+          "type": "prose",
+          "source": "limitations"
+        },
+        {
+          "type": "actions",
+          "variant": "one closing action in the tool's own verb, pointing back at",
+          "source": "start-citation"
+        },
+        {
+          "type": "group",
+          "span": 8,
+          "children": [
+            {
+              "type": "faq",
+              "source": "faq"
+            }
+          ]
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "chicago-citation-formatter",
+    "title": "Chicago citation generator",
+    "jtbd": "Take one source (URL, book title, ISBN, DOI or typed fields) and format it into two pasteable Chicago citation lines — footnote and bibliography — in the chosen system (notes-bibliography or author-date) and edition (16th or 17th).",
+    "inputs": [
+      {
+        "id": "source",
+        "kind": "text",
+        "label": "Source",
+        "help": "Paste a URL, DOI or ISBN, type a book title, or fill in the fields below.",
+        "placeholder": "URL, DOI, ISBN, book title, or the details you have",
+        "required": true
+      },
+      {
+        "id": "source-type",
+        "kind": "select",
+        "label": "Source type",
+        "required": true,
+        "options": [
+          {
+            "value": "book",
+            "label": "Book"
+          },
+          {
+            "value": "journal_article",
+            "label": "Journal article"
+          },
+          {
+            "value": "webpage",
+            "label": "Web page"
+          }
+        ]
+      },
+      {
+        "id": "author",
+        "kind": "text",
+        "label": "Author",
+        "placeholder": "Jane Austen"
+      },
+      {
+        "id": "title",
+        "kind": "text",
+        "label": "Title",
+        "placeholder": "Pride and Prejudice"
+      },
+      {
+        "id": "publisher",
+        "kind": "text",
+        "label": "Publisher or journal",
+        "placeholder": "T. Egerton"
+      },
+      {
+        "id": "place",
+        "kind": "text",
+        "label": "Place of publication",
+        "placeholder": "London"
+      },
+      {
+        "id": "year",
+        "kind": "text",
+        "label": "Publication year",
+        "placeholder": "1813"
+      },
+      {
+        "id": "volume",
+        "kind": "text",
+        "label": "Volume",
+        "placeholder": "12"
+      },
+      {
+        "id": "issue",
+        "kind": "text",
+        "label": "Issue",
+        "placeholder": "3"
+      },
+      {
+        "id": "pages",
+        "kind": "text",
+        "label": "Pages",
+        "placeholder": "45–58"
+      },
+      {
+        "id": "locator",
+        "kind": "text",
+        "label": "Page you are citing",
+        "placeholder": "47"
+      },
+      {
+        "id": "system",
+        "kind": "select",
+        "label": "Citation system",
+        "required": true,
+        "options": [
+          {
+            "value": "notes_bibliography",
+            "label": "Notes-bibliography"
+          },
+          {
+            "value": "author_date",
+            "label": "Author-date"
+          }
+        ]
+      },
+      {
+        "id": "edition",
+        "kind": "select",
+        "label": "Chicago edition",
+        "required": true,
+        "options": [
+          {
+            "value": "17",
+            "label": "17th edition"
+          },
+          {
+            "value": "16",
+            "label": "16th edition"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Two pasteable Chicago citation lines",
+      "description": "A proof sheet with a numbered footnote line and a hanging-indent bibliography line drawn from the same source, each line labelled with the rule it follows and the edition it applies to; any field the"
+    },
+    "acceptance": [
+      {
+        "id": "book-notes",
+        "given": {
+          "source-type": "book",
+          "author": "Jane Austen",
+          "title": "Pride and Prejudice",
+          "publisher": "T. Egerton",
+          "place": "London",
+          "year": "1813",
+          "locator": "3",
+          "system": "notes_bibliography",
+          "edition": "16"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Austen, Jane"
+          },
+          {
+            "kind": "contains",
+            "value": "Pride and Prejudice"
+          },
+          {
+            "kind": "contains",
+            "value": "T. Egerton"
+          },
+          {
+            "kind": "contains",
+            "value": "1813"
+          },
+          {
+            "kind": "contains",
+            "value": "16th edition"
+          }
+        ],
+        "steps": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "journal-article-notes",
+        "given": {
+          "source-type": "journal_article",
+          "author": "Maria Hernandez",
+          "title": "Coral Bleaching in the Caribbean",
+          "publisher": "Journal of Marine Studies",
+          "year": "2021",
+          "volume": "12",
+          "issue": "3",
+          "pages": "45–58",
+          "locator": "47",
+          "system": "notes_bibliography",
+          "edition": "16"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Hernandez, Maria"
+          },
+          {
+            "kind": "contains",
+            "value": "Coral Bleaching in the Caribbean"
+          },
+          {
+            "kind": "contains",
+            "value": "Journal of Marine Studies"
+          },
+          {
+            "kind": "contains",
+            "value": "no. 3"
+          },
+          {
+            "kind": "contains",
+            "value": "2021"
+          }
+        ],
+        "steps": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "author-date-pair",
+        "given": {
+          "source-type": "journal_article",
+          "author": "Maria Hernandez",
+          "title": "Coral Bleaching in the Caribbean",
+          "publisher": "Journal of Marine Studies",
+          "year": "2021",
+          "volume": "12",
+          "issue": "3",
+          "pages": "45–58",
+          "locator": "47",
+          "system": "author_date",
+          "edition": "17"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "(Hernandez 2021"
+          },
+          {
+            "kind": "contains",
+            "value": "47"
+          },
+          {
+            "kind": "contains",
+            "value": "Hernandez, Maria"
+          },
+          {
+            "kind": "contains",
+            "value": "17th edition"
+          }
+        ],
+        "steps": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      },
+      {
+        "id": "missing-fields-marked",
+        "given": {
+          "source-type": "webpage",
+          "title": "Coral Bleaching in the Caribbean",
+          "system": "notes_bibliography",
+          "edition": "17"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "missing"
+          },
+          {
+            "kind": "not-contains",
+            "value": "n.d."
+          }
+        ],
+        "steps": [
+          "s1",
+          "s2",
+          "s3"
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The formatting rules run as JavaScript in the visitor's own browser; the text typed into the generator is never uploaded to the site's server. Automatic metadata lookup by DOI, ISBN or URL is a paid f"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Take one source (URL, book title, ISBN, DOI or typed fields) and format it into two pasteable Chicago citation lines — footnote and bibliography — in the chosen system (notes-bibliography or author-date) and edition (16th or 17th)."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","live_payment_keys"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "3ef04cb3024bbd9e3ed1e5d0c6a2c399b44b233aeded392c4f76fb0cdce98c8b",
+  "assetPlan": [
+  {
+    "path": "/images/pexels-books-stack-study.jpg",
+    "subject": "a short stack of academic books on a desk beside a sheet of handwritten notes, in daylight",
+    "purpose": "",
+    "alt": "A stack of books on a desk next to a sheet of handwritten notes in daylight",
+    "source": "https://images.pexels.com/photos/12561284/pexels-photo-12561284.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/notebook-and-books-on-table-12561284/",
+    "license": "pexels-license",
+    "attribution": "An Tran via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "examples",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Set as one wide band under the examples heading, cropped to the books' spines and the note paper, desaturated slightly so the vermilion rules in the examples st",
+    "shape": "wide band, full column width, 6px corners",
+    "caption": "The example below was formatted from a book whose author, title, publisher and year were typed in by hand."
+  },
+  {
+    "path": "/images/pexels-person-writing-notes.jpg",
+    "subject": "a person's hands writing a note in a notebook with a laptop beside them",
+    "purpose": "",
+    "alt": "Hands writing in a notebook beside a laptop",
+    "source": "https://images.pexels.com/photos/7504756/pexels-photo-7504756.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/photo-of-a-person-s-hands-writing-with-a-black-pen-7504756/",
+    "license": "pexels-license",
+    "attribution": "cottonbro studio via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "limitations",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Cut as a tall rectangle beside the limitations text, at the reading column's edge, so the page reads as a note-taking space rather than a decoration band.",
+    "shape": "tall portrait rectangle, 6px corners",
+    "caption": "Check each generated line against the source you have before you submit it."
+  },
+  {
+    "path": "/images/entities/nb-book.svg",
+    "subject": "Book",
+    "purpose": "",
+    "alt": "Book",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "nb-book",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/nb-journal.svg",
+    "subject": "Journal article",
+    "purpose": "",
+    "alt": "Journal article",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "nb-journal",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/nb-web.svg",
+    "subject": "Web page",
+    "purpose": "",
+    "alt": "Web page",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "nb-web",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-free.svg",
+    "subject": "Free",
+    "purpose": "",
+    "alt": "Free",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-free",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-pro.svg",
+    "subject": "Pro — $7.99/mo",
+    "purpose": "",
+    "alt": "Pro — $7.99/mo",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-pro",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-pro-annual.svg",
+    "subject": "Pro — $6.66/mo, billed $79.90 yearly",
+    "purpose": "",
+    "alt": "Pro — $6.66/mo, billed $79.90 yearly",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-pro-annual",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-pro-plus.svg",
+    "subject": "Pro+ — $13.99/mo",
+    "purpose": "",
+    "alt": "Pro+ — $13.99/mo",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-pro-plus",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/plan-pro-plus-annual.svg",
+    "subject": "Pro+ — $11.66/mo, billed $139.90 yearly",
+    "purpose": "",
+    "alt": "Pro+ — $11.66/mo, billed $139.90 yearly",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "plan-pro-plus-annual",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-lookups.svg",
+    "subject": "Automatic metadata lookups per month",
+    "purpose": "",
+    "alt": "Automatic metadata lookups per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-lookups",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-lists.svg",
+    "subject": "Saved reference lists",
+    "purpose": "",
+    "alt": "Saved reference lists",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-lists",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-batch.svg",
+    "subject": "Batch conversion of a whole reference list",
+    "purpose": "",
+    "alt": "Batch conversion of a whole reference list",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-batch",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-export.svg",
+    "subject": "Export as BibTeX or plain text",
+    "purpose": "",
+    "alt": "Export as BibTeX or plain text",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-export",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cmp-manual.svg",
+    "subject": "Manual formatting in your browser",
+    "purpose": "",
+    "alt": "Manual formatting in your browser",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cmp-manual",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/chicagocitation-row.svg",
+    "subject": "Chicagocitation",
+    "purpose": "",
+    "alt": "Chicagocitation",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "chicagocitation-row",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/zotero-row.svg",
+    "subject": "Zotero",
+    "purpose": "",
+    "alt": "Zotero",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "zotero-row",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/scribbr-row.svg",
+    "subject": "Scribbr",
+    "purpose": "",
+    "alt": "Scribbr",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "scribbr-row",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/citationsy-row.svg",
+    "subject": "Citationsy",
+    "purpose": "",
+    "alt": "Citationsy",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "citationsy-row",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/ccg-row.svg",
+    "subject": "chicagocitationgenerator.com",
+    "purpose": "",
+    "alt": "chicagocitationgenerator.com",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "ccg-row",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": "",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "chicago-citation-formatter"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Newsreader:wght@400;700&display=swap"],
+  "ogImage": "/images/pexels-books-stack-study.jpg",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Tool",
+    "links": [
+      {
+        "label": "Citation generator",
+        "href": "/"
+      },
+      {
+        "label": "Chicago citation generator comparison",
+        "href": "/chicago-citation-generator-comparison/"
+      }
+    ]
+  },
+  {
+    "title": "Site",
+    "links": [
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refunds",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Chicagocitation is an independent site and is not affiliated with, endorsed by or connected to The University of Chicago Press or to any other publisher, university or citation tool named on this site. Chicago rules are applied as described on each result; check the output against your own course or"
+}
