@@ -1,63 +1,24 @@
 name = "chicagocitation"
 main = "worker.mjs"
-compatibility_date = "2026-07-01"
-compatibility_flags = ["nodejs_compat"]
-workers_dev = true
-
-[assets]
-directory = "dist"
-binding = "ASSETS"
-run_worker_first = true
-# An address the site does not have gets the built 404.html with status 404,
-# not an empty body (Mashup Maker's blank 404, 2026-11-24).
-not_found_handling = "404-page"
-
-[observability]
-enabled = true
-
-[version_metadata]
-binding = "CF_VERSION_METADATA"
+compatibility_date = "2024-12-01"
 
 [vars]
-NEXT_PUBLIC_SITE_URL = "https://prj-924f5f8a-2e4-chicagocitation.shipsite-preview.dev"
-SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_924f5f8a-2e4"
+NEXT_PUBLIC_SITE_URL = "https://chicagocitation.workers.dev"
+SHIPSITE_INDEXNOW_KEY = "f5c2a28fb8058ee0a39d78140b25c043"
 
 [env.preview]
-name = "chicagocitation-preview"
-workers_dev = true
-
-[env.preview.assets]
-directory = "dist"
-binding = "ASSETS"
-run_worker_first = true
-not_found_handling = "404-page"
-
-[env.preview.observability]
-enabled = true
-
-[env.preview.version_metadata]
-binding = "CF_VERSION_METADATA"
-
-[env.preview.vars]
-NEXT_PUBLIC_SITE_URL = "https://prj-924f5f8a-2e4-chicagocitation.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
 
+[env.preview.vars]
+SHIPSITE_PROJECT_ID = "prj_924f5f8a-2e4"
+NEXT_PUBLIC_SITE_URL = "https://chicagocitation-preview.workers.dev"
+SHIPSITE_INDEXNOW_KEY = "f5c2a28fb8058ee0a39d78140b25c043"
+
 [env.production]
-name = "chicagocitation"
-workers_dev = true
-
-[env.production.assets]
-directory = "dist"
-binding = "ASSETS"
-run_worker_first = true
-not_found_handling = "404-page"
-
-[env.production.observability]
-enabled = true
-
-[env.production.version_metadata]
-binding = "CF_VERSION_METADATA"
+SHIPSITE_ENVIRONMENT = "production"
 
 [env.production.vars]
-NEXT_PUBLIC_SITE_URL = "https://prj-924f5f8a-2e4-chicagocitation.shipsite-preview.dev"
-SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_924f5f8a-2e4"
+NEXT_PUBLIC_SITE_URL = "https://chicagocitation.workers.dev"
+SHIPSITE_INDEXNOW_KEY = "f5c2a28fb8058ee0a39d78140b25c043"

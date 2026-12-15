@@ -1,1 +1,34 @@
-{}
+{
+  "/images/pexels-books-stack-study.jpg": {
+    "width": 867,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/pexels-books-stack-study.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pexels-books-stack-study.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/pexels-person-writing-notes.jpg": {
+    "width": 867,
+    "height": 1300,
+    "variants": [
+      {
+        "src": "/images/derived/pexels-person-writing-notes.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/pexels-person-writing-notes.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  }
+}

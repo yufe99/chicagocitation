@@ -196,12 +196,23 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+import { handleApi } from "./backend/api.mjs";
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const pathname = new URL(request.url).pathname;
+    // The IndexNow key file the owner connected, served from its own Worker var.
+    if (pathname === "/indexnow-key.txt") {
+      const key = env.SHIPSITE_INDEXNOW_KEY;
+      if (key) return new Response(key, { status: 200, headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" } });
+      return new Response("Not Found", { status: 404, headers: { "Content-Type": "text/plain; charset=utf-8" } });
+    }
+    // The site's own API lives here; the static assets layer never sees it.
+    if (pathname.startsWith("/api/")) return handleApi(request, env, ctx);
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
