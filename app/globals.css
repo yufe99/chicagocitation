@@ -599,6 +599,35 @@ img {
 /* Cards and surfaces                                                 */
 /* ------------------------------------------------------------------ */
 
+/* Card gallery: equal-width columns, one rule shared by every page. */
+.cc-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: var(--cc-space-4);
+  margin-top: var(--cc-space-4);
+}
+
+.cc-items .cc-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--cc-space-2);
+  padding: var(--cc-space-4) var(--cc-space-5);
+}
+
+.cc-items .cc-item-title {
+  font-size: var(--cc-text-lg);
+}
+
+.cc-items .cc-item-body {
+  color: var(--cc-ink-soft);
+}
+
+@media (max-width: 640px) {
+  .cc-items {
+    grid-template-columns: 1fr;
+  }
+}
+
 .cc-card {
   background: var(--cc-surface);
   border-radius: var(--cc-radius);

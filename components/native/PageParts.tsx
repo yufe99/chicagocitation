@@ -3,12 +3,17 @@ import type { ReactNode } from "react";
 /* Shared renderers for approved copy structures (sections, items, steps,
    tables, FAQ). Every page composes these in its own order. */
 
-export function RichText({ text }: { text: string }) {
+/* Approved copy may carry a small, trusted set of inline HTML tags (em, sup,
+   strong, br, a) beside markdown emphasis/links. Render them as elements; the
+   whitelist keeps raw tags out of the page. */
+const INLINE_TAGS = new Set(["em", "sup", "strong", "br", "a"]);
+
+function renderMarkdown(text: string, keyBase: number): ReactNode[] {
   const tokens: ReactNode[] = [];
   const regex = /\[([^\]]+)\]\(([^)]+)\)|\*([^*]+)\*/g;
   let last = 0;
   let m: RegExpExecArray | null;
-  let key = 0;
+  let key = keyBase;
   while ((m = regex.exec(text)) !== null) {
     if (m.index > last) tokens.push(text.slice(last, m.index));
     if (m[1] !== undefined) {
@@ -23,7 +28,82 @@ export function RichText({ text }: { text: string }) {
     last = regex.lastIndex;
   }
   if (last < text.length) tokens.push(text.slice(last));
-  return <>{tokens}</>;
+  return tokens;
+}
+
+function renderInlineHtml(text: string, keyBase: number): ReactNode[] {
+  const out: ReactNode[] = [];
+  let key = keyBase;
+  let i = 0;
+  while (i < text.length) {
+    const lt = text.indexOf("<", i);
+    if (lt === -1) {
+      out.push(...renderMarkdown(text.slice(i), key));
+      key += 1;
+      break;
+    }
+    if (lt > i) {
+      out.push(...renderMarkdown(text.slice(i, lt), key));
+      key += 1;
+    }
+    const gt = text.indexOf(">", lt);
+    if (gt === -1) {
+      out.push(text.slice(lt));
+      break;
+    }
+    const tag = text.slice(lt + 1, gt);
+    const isClosing = tag.startsWith("/");
+    const name = tag.replace(/^\//, "").split(/[\s/>]/)[0].toLowerCase();
+    if (!INLINE_TAGS.has(name) || isClosing) {
+      out.push(text.slice(lt, gt + 1));
+      i = gt + 1;
+      continue;
+    }
+    if (name === "br" || tag.endsWith("/")) {
+      out.push(<br key={key++} />);
+      i = gt + 1;
+      continue;
+    }
+    const close = `</${name}>`;
+    const closeIdx = text.indexOf(close, gt + 1);
+    if (closeIdx === -1) {
+      out.push(text.slice(lt, gt + 1));
+      i = gt + 1;
+      continue;
+    }
+    const inner = text.slice(gt + 1, closeIdx);
+    const children = renderInlineHtml(inner, key);
+    key += children.length + 1;
+    if (name === "em") {
+      out.push(<em key={key++}>{children}</em>);
+    } else if (name === "sup") {
+      out.push(<sup key={key++}>{children}</sup>);
+    } else if (name === "strong") {
+      out.push(<strong key={key++}>{children}</strong>);
+    } else if (name === "a") {
+      const href = /\bhref\s*=\s*"([^"]*)"/i.exec(tag)?.[1] ?? "";
+      const safe = href.startsWith("/") || href.startsWith("https://") ? href : "#";
+      if (safe.startsWith("https://")) {
+        out.push(
+          <a key={key++} href={safe} data-prose-link="" rel="nofollow noopener" target="_blank">
+            {children}
+          </a>
+        );
+      } else {
+        out.push(
+          <a key={key++} href={safe} data-prose-link="">
+            {children}
+          </a>
+        );
+      }
+    }
+    i = closeIdx + close.length;
+  }
+  return out;
+}
+
+export function RichText({ text }: { text: string }) {
+  return <>{renderInlineHtml(String(text ?? ""), 0)}</>;
 }
 
 export function DataTable({ table }: { table: any }) {

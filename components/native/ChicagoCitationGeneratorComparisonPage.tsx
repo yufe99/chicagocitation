@@ -64,9 +64,17 @@ export default function ChicagoCitationGeneratorComparisonPage({
               The generator is on the home page — paste one source and read the footnote and
               bibliography entry with the rule basis beside it.
             </p>
-            <a className="cc-btn cc-btn--primary" href="/#tool">
-              Open the citation generator
-            </a>
+            <div className="cc-closing__ctas">
+              <a className="cc-btn cc-btn--primary" href="/#tool">
+                Open the citation generator
+              </a>
+              <a
+                className="cc-btn cc-btn--secondary"
+                href="/chicago-in-text-citation/"
+              >
+                Read the in-text citation guide
+              </a>
+            </div>
           </section>
         </div>
       </main>

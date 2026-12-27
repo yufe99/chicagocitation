@@ -11,6 +11,7 @@ import ContactPage from "./ContactPage";
 import PrivacyPage from "./PrivacyPage";
 import TermsPage from "./TermsPage";
 import ChicagoCitationGeneratorComparisonPage from "./ChicagoCitationGeneratorComparisonPage";
+import ChicagoInTextCitationPage from "./ChicagoInTextCitationPage";
 import CookiesPage from "./CookiesPage";
 import RefundPage from "./RefundPage";
 
@@ -32,6 +33,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/privacy/": PrivacyPage,
   "/terms/": TermsPage,
   "/chicago-citation-generator-comparison/": ChicagoCitationGeneratorComparisonPage,
+  "/chicago-in-text-citation/": ChicagoInTextCitationPage,
   "/cookies/": CookiesPage,
   "/refund/": RefundPage,
 };

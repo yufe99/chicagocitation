@@ -1,0 +1,120 @@
+{
+  "title": "Chicago In-Text Citation – Author-Date and Notes",
+  "description": "Chicago in-text citation guide: author-date (Smith 2024, 23) and notes-bibliography superscript notes, with 17th/18th edition rules and examples.",
+  "h1": "Chicago In-Text Citation: Author-Date and Notes",
+  "heroText": "Chicago style has two in-text citation systems: author-date and notes-bibliography. They are not interchangeable — pick one and use it throughout your paper. This page shows how each system works, what the 17th and 18th editions changed, and how to get a correct in-text citation from the free tool.",
+  "ctas": [
+    {
+      "label": "Open the free Chicago citation generator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See Chicago citation examples",
+      "href": "/#examples"
+    }
+  ],
+  "sections": [
+    {
+      "id": "two-systems",
+      "title": "Two systems, one paper",
+      "body": "Chicago has two in-text systems: author-date and notes-bibliography. Author-date puts a parenthetical citation inside your sentence. Notes-bibliography puts a superscript number after the cited passage that points to a footnote or endnote. Mixing them is the most common Chicago bibliography error — an author-date parenthetical in a notes-bibliography paper, or a footnote number in an author-date paper. Choose one system before your first citation and stay with it throughout the paper."
+    },
+    {
+      "id": "author-date",
+      "title": "Author-Date: the parenthetical in your sentence",
+      "body": "In author-date, the in-text citation sits inside the sentence, in parentheses: (Smith 2024, 23). It carries the author's last name, the year, and the page. Full details — the title, publisher, URL — go in the reference list at the end of the paper, where the entry starts with the author's last name and the year. Use the parenthetical for every citation of that source; the reference list entry appears once, at the end. If you cite the same source again on a different page, change only the page number in the parenthetical.",
+      "items": [
+        {
+          "title": "In-text",
+          "body": "(Smith 2024, 23)"
+        },
+        {
+          "title": "Reference list",
+          "body": "Smith, John. 2024. <em>Book Title</em>. Chicago: University of Chicago Press."
+        }
+      ]
+    },
+    {
+      "id": "notes-bibliography",
+      "title": "Notes & Bibliography: the superscript number",
+      "body": "In notes-bibliography, a superscript number follows the cited passage: Smith's argument.<sup>1</sup> The number points to a footnote at the bottom of the page or an endnote at the end of the paper. The first citation uses the full note with complete details. Later citations of the same source use the shortened note: the author's last name, a shortened title, and the page. The bibliography entry appears once, at the end, with full details. The superscript number goes after any punctuation, including the period. See the <a href=\"/chicago-citation-generator-comparison/\">notes-bibliography guide</a> for the full system.",
+      "items": [
+        {
+          "title": "Full note",
+          "body": "1. John Smith, <em>Book Title</em> (Chicago: University of Chicago Press, 2024), 23."
+        },
+        {
+          "title": "Shortened note",
+          "body": "2. Smith, <em>Book Title</em>, 45."
+        },
+        {
+          "title": "Bibliography",
+          "body": "Smith, John. <em>Book Title</em>. Chicago: University of Chicago Press, 2024."
+        }
+      ]
+    },
+    {
+      "id": "editions",
+      "title": "The 17th and 18th editions: what changed",
+      "body": "Between the 17th and 18th editions, two in-text rules changed: the et al. threshold and the book place-of-publication rule. The et al. threshold affects how many authors you list before using et al. The place-of-publication rule affects whether you include the city in a book's bibliography entry. Confirm which edition your instructor, department or journal requires before you cite. The free tool formats in the 16th and 17th editions — if you need the 18th, use the 17th output and adjust for the changes."
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example: from source to pasted citation",
+      "body": "Here's a full run for a book with two authors, from the source you have to the lines you paste. Use the same steps for any source: book, article, chapter, website.",
+      "items": [
+        {
+          "title": "What you have",
+          "body": "A book by Sarah Mitchell and David Chen, <em>Digital Scholarship and the Archive</em>, published by the University of Chicago Press in 2024. You're citing page 23."
+        },
+        {
+          "title": "What you enter",
+          "body": "Open the tool. Choose notes-bibliography or author-date, choose the 17th edition, and enter: Mitchell, Sarah; Chen, David; <em>Digital Scholarship and the Archive</em>; University of Chicago Press; 2024; page 23. Leave blank anything you can't find."
+        },
+        {
+          "title": "Author-date output",
+          "body": "In-text: (Mitchell and Chen 2024, 23)<br>Reference list: Mitchell, Sarah, and David Chen. 2024. <em>Digital Scholarship and the Archive</em>. Chicago: University of Chicago Press."
+        },
+        {
+          "title": "Notes output",
+          "body": "Full note: 1. Sarah Mitchell and David Chen, <em>Digital Scholarship and the Archive</em> (Chicago: University of Chicago Press, 2024), 23.<br>Shortened note: 2. Mitchell and Chen, <em>Digital Scholarship and the Archive</em>, 45.<br>Bibliography: Mitchell, Sarah, and David Chen. <em>Digital Scholarship and the Archive</em>. Chicago: University of Chicago Press, 2024."
+        }
+      ]
+    },
+    {
+      "id": "journal-article",
+      "title": "Journal article: what's different",
+      "body": "A journal article adds elements a book doesn't have: an article title in quotation marks, a journal name, a volume, an issue, and a page range. The in-text citation keeps the same shape; the reference list and bibliography carry the extra elements.",
+      "items": [
+        {
+          "title": "Author-date",
+          "body": "In-text: (Johnson 2023, 45)<br>Reference list: Johnson, Emily. 2023. \"Reconsidering the Digital Archive.\" <em>Journal of Digital Humanities</em> 12, no. 3: 45–52."
+        },
+        {
+          "title": "Notes",
+          "body": "Full note: 1. Emily Johnson, \"Reconsidering the Digital Archive,\" <em>Journal of Digital Humanities</em> 12, no. 3 (2023): 45.<br>Shortened note: 2. Johnson, \"Reconsidering the Digital Archive,\" 45.<br>Bibliography: Johnson, Emily. \"Reconsidering the Digital Archive.\" <em>Journal of Digital Humanities</em> 12, no. 3 (2023): 45–52."
+        }
+      ]
+    },
+    {
+      "id": "verify",
+      "title": "Verify every field against the source",
+      "body": "The tool's output is only as good as what you typed. Check each field against the source before you paste. In author-date, check the author's last name, year, and page. In notes, check the author, title, publisher, year, and page. If the tool marked a field missing, don't invent one — add it yourself or leave it out. The tool marks missing fields explicitly, so you know exactly what's missing and what you need to fix. A citation that passes this check is ready to paste; a citation that fails it needs one more pass through the source."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What if my source has no page numbers?",
+      "answer": "In author-date, cite just the author and year: (Smith 2024). In notes, use the full note without a page: 1. John Smith, <em>Book Title</em> (Publisher, 2024). The tool marks the page field missing rather than inventing a number."
+    },
+    {
+      "question": "How do I cite a webpage?",
+      "answer": "In author-date, cite the author and year in the parenthetical and put the URL in the reference list: (Smith 2024). Smith, John. 2024. \"Page Title.\" Website Name. URL. In notes, use the full note with the URL and access date: 1. John Smith, \"Page Title,\" Website Name, accessed 15 Dec 2026, URL."
+    },
+    {
+      "question": "Do I need an account to use the tool?",
+      "answer": "No. The free tool runs on your own device, no sign-up, no count. An account comes only if you want to save a reference list or use the paid tiers. See <a href=\"/pricing/\">pricing</a>."
+    }
+  ]
+}
