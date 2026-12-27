@@ -255,8 +255,11 @@ async function handle(request, env, ctx) {
     if (!name || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || message.length < 5) {
       return errorBody("bad_request", 400);
     }
-    const row = await insertContact(db, { path: url.searchParams.get("path") ?? "/contact/", name, email, message });
-    return json({ ok: true, messageId: row.id });
+    if (!db) {
+      return errorBody("database_unavailable", 503);
+    }
+    const messageId = await insertContact(db, { path: url.searchParams.get("path") ?? "/contact/", name, email, message });
+    return json({ ok: true, messageId });
   }
 
   // POST /api/_site/events — the site's own analytics events (never the funnel names).

@@ -12,17 +12,17 @@
   ],
   "sections": [
     {
-      "id": "none",
+      "id": "what-to-write-about",
       "title": "What to write about",
       "body": "A result that looks wrong, a feature that is missing, a question about a paid plan or a charge, or a request about your data. All of these reach the same person."
     },
     {
-      "id": "none",
+      "id": "what-to-include",
       "title": "What to include",
       "body": "For a wrong result, give the source you entered, the system and edition you chose, and the output you expected. For a billing question, give the plan and the date of the charge. For a data request, give the email address on the account. Without these, the answer usually needs another round of questions."
     },
     {
-      "id": "none",
+      "id": "what-we-cannot-help-with",
       "title": "What we cannot help with",
       "body": "We cannot look up your source for you, write or edit your paper, decide which argument is right, or answer questions about The Chicago Manual of Style itself. We also cannot restore a reference list that was never saved in a browser profile."
     }

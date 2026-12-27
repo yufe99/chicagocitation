@@ -55,10 +55,8 @@ CREATE TABLE IF NOT EXISTS metadata_usage (
 CREATE TABLE IF NOT EXISTS shipsite_contact_messages (
   id TEXT PRIMARY KEY,
   path TEXT NOT NULL,
-  name TEXT,
-  email TEXT,
-  message TEXT NOT NULL,
-  created_at INTEGER NOT NULL
+  payload TEXT NOT NULL,
+  created_at TEXT NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS shipsite_events (

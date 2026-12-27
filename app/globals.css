@@ -404,6 +404,10 @@ img {
   }
   .cc-menu-button {
     display: inline-flex;
+  }
+  /* The "See plans" action moves into the drawer on a phone, so the actions
+     row owns the right edge and the menu button always stays in the screen. */
+  .cc-header__actions {
     margin-left: auto;
   }
   .cc-drawer[data-open="true"] {
@@ -593,6 +597,15 @@ img {
 
 .cc-btn--block {
   width: 100%;
+}
+
+/* On a phone the header keeps only the menu button; the "See plans" action
+   is in the drawer (Pricing is a nav link), so the button never runs past
+   the screen. Sits after .cc-btn so the display: none wins the tie. */
+@media (max-width: 640px) {
+  .cc-header__cta {
+    display: none;
+  }
 }
 
 /* ------------------------------------------------------------------ */

@@ -132,12 +132,12 @@ export async function orderStatus(db, externalId) {
 }
 
 export async function insertContact(db, { path, name, email, message }) {
-  const id = `cm_${crypto.randomUUID().replaceAll("-", "").slice(0, 16)}`;
+  const id = `msg_${crypto.randomUUID().replaceAll("-", "").slice(0, 16)}`;
   await db
     .prepare(
-      "INSERT INTO shipsite_contact_messages (id, path, name, email, message, created_at) VALUES (?, ?, ?, ?, ?, ?)"
+      "INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?, ?, ?, ?)"
     )
-    .bind(id, path, name, email, message, new Date().toISOString())
+    .bind(id, path, JSON.stringify({ name, email, message }), new Date().toISOString())
     .run();
   return id;
 }
