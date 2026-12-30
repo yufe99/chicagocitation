@@ -70,6 +70,25 @@ export default function Chicago17thVs16thEditionPage({
             </section>
           ))}
 
+          <section
+            className="cc-section cc-section--tight"
+            aria-labelledby="vs-tools-link"
+          >
+            <h2 id="vs-tools-link" className="cc-prose-title">
+              Compare the tools
+            </h2>
+            <p className="cc-prose">
+              Not sure which tool formats your Chicago citations?{" "}
+              <a
+                href="/chicago-citation-generator-vs-zotero-scribbr/"
+                data-prose-link=""
+              >
+                See how Chicagocitation, Zotero, Scribbr and Citewrite compare
+              </a>
+              .
+            </p>
+          </section>
+
           <Faq faq={content.faq ?? []} />
         </div>
       </main>

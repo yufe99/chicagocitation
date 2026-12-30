@@ -13,6 +13,7 @@ import TermsPage from "./TermsPage";
 import ChicagoCitationGeneratorComparisonPage from "./ChicagoCitationGeneratorComparisonPage";
 import ChicagoInTextCitationPage from "./ChicagoInTextCitationPage";
 import Chicago17thVs16thEditionPage from "./Chicago17thVs16thEditionPage";
+import ChicagoCitationGeneratorVsZoteroScribbrPage from "./ChicagoCitationGeneratorVsZoteroScribbrPage";
 import CookiesPage from "./CookiesPage";
 import RefundPage from "./RefundPage";
 
@@ -36,6 +37,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/chicago-citation-generator-comparison/": ChicagoCitationGeneratorComparisonPage,
   "/chicago-in-text-citation/": ChicagoInTextCitationPage,
   "/chicago-17th-vs-16th-edition/": Chicago17thVs16thEditionPage,
+  "/chicago-citation-generator-vs-zotero-scribbr/": ChicagoCitationGeneratorVsZoteroScribbrPage,
   "/cookies/": CookiesPage,
   "/refund/": RefundPage,
 };

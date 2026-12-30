@@ -59,6 +59,17 @@ export default function ChicagoInTextCitationPage({
               </a>
               .
             </p>
+            <p className="cc-prose">
+              Comparing the tools?{" "}
+              <a
+                href="/chicago-citation-generator-vs-zotero-scribbr/"
+                data-prose-link=""
+              >
+                See how Chicagocitation compares with Zotero, Scribbr and
+                Citewrite
+              </a>
+              .
+            </p>
           </section>
 
           <Faq faq={content.faq ?? []} />

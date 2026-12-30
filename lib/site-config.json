@@ -288,6 +288,17 @@
       "navLabel": "17th vs 16th Edition",
       "lastModified": "2026-12-30",
       "canonical": "/chicago-17th-vs-16th-edition/"
+    },
+    {
+      "path": "/chicago-citation-generator-vs-zotero-scribbr/",
+      "contentKey": "chicago-citation-generator-vs-zotero-scribbr",
+      "role": "compare",
+      "title": "Chicago Citation Generator vs Zotero, Scribbr & Citewrite",
+      "description": "Compare Chicagocitation, Zotero, Scribbr and Citewrite for Chicago citations: coverage, footnotes, free limits, metadata lookup, and which fits your task.",
+      "index": true,
+      "navLabel": "vs Zotero & Scribbr",
+      "lastModified": "2026-12-30",
+      "canonical": "/chicago-citation-generator-vs-zotero-scribbr/"
     }
   ],
   "nav": [
@@ -310,6 +321,10 @@
     {
       "label": "17th vs 16th Edition",
       "href": "/chicago-17th-vs-16th-edition/"
+    },
+    {
+      "label": "vs Zotero & Scribbr",
+      "href": "/chicago-citation-generator-vs-zotero-scribbr/"
     }
   ],
   "navGroups": [],
