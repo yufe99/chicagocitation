@@ -1,0 +1,167 @@
+{
+  "title": "Chicago 17th vs 16th Edition: What Changed for Citations",
+  "description": "See what changed in Chicago 17th vs 16th edition for footnotes, bibliographies, author-date citations — author names, titles, dates, places, and more.",
+  "h1": "Chicago 17th vs 16th Edition: What Actually Changed for Citations",
+  "heroText": "The 17th edition of the Chicago Manual of Style changed a handful of rules that touch how you write footnotes, bibliographies and author-date citations. The one you'll notice most: place of publication is no longer required in a bibliography entry, and 'Ibid.' is gone from the notes system. This page shows you, side by side, what actually changed between the 16th and 17th editions — and what did not — so you cite with the right edition without guessing.",
+  "ctas": [
+    {
+      "label": "Open the free Chicago citation generator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Compare this tool with the alternatives",
+      "href": "/chicago-citation-generator-comparison/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "field-comparison",
+      "title": "Citation fields, side by side",
+      "body": "Three fields decide most of the difference between a 16th and a 17th edition citation. Here is where each one stands in both editions. Enter the same details in the tool, select the edition, and it produces these lines.",
+      "items": [
+        {
+          "title": "Author name format",
+          "body": "The pattern is the same in both editions: in a note you write the author's first name first, in a bibliography entry you invert to last name first. This did not change between editions."
+        },
+        {
+          "title": "Book title treatment",
+          "body": "Book titles are italicized in both editions, in notes and in bibliography entries. This did not change between editions."
+        },
+        {
+          "title": "Journal title treatment",
+          "body": "In both editions, a journal article title goes in quotation marks and the journal title is italicized, followed by volume, issue, year and page range. This did not change between editions."
+        },
+        {
+          "title": "Publication date",
+          "body": "Both editions require the publication year in a note and in a bibliography entry. The 17th edition adds one clarification: give the year of the edition you actually consulted, not the year of a reprint or a digital release."
+        },
+        {
+          "title": "Publication place",
+          "body": "This is the biggest change. In the 16th edition, every book bibliography entry carried the place of publication: Author. Title. Place: Publisher, Year. In the 17th, you omit the place for well-known publishing cities and keep it only when it helps identify the edition. The publisher and the year stay. In notes, the place is still included."
+        }
+      ]
+    },
+    {
+      "id": "seventeenth-changes",
+      "title": "What the 17th edition changed",
+      "body": "The 17th edition made a small set of changes that touch citations. The biggest — dropping the place of publication in bibliography entries for well-known cities — is shown in the field comparison above. Here are the other changes that matter for a bibliography or a set of footnotes.",
+      "items": [
+        {
+          "title": "Personal name spelling",
+          "body": "Follow the person's own preferred form. Keep particles like 'de' or 'von' as the person uses them. For non-Western names, follow the person's own order. The 16th edition was less explicit on all three."
+        },
+        {
+          "title": "Place name spelling",
+          "body": "Give place names in their local form. München, not Munich. The 16th edition did not require this."
+        },
+        {
+          "title": "Anonymously published titles",
+          "body": "The 17th edition clarifies: a title published anonymously is given in the form it appears on the title page, without inventing an author. The 16th edition was less clear on this."
+        },
+        {
+          "title": "Abbreviations",
+          "body": "The 17th edition updated the abbreviation lists. Use the abbreviation the source itself uses, and spell out a term the first time if the abbreviation is not standard."
+        },
+        {
+          "title": "Numbers",
+          "body": "The 17th edition refined the guidance on numerals. These are style details — they matter in a published paper, but rarely in a graded bibliography."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "The same book and article, both editions",
+      "body": "Take one book and one journal article. Here is how each is cited as a footnote and a bibliography entry in the 16th and 17th editions. Enter the same details in the tool, select the edition, and it produces these lines. The tool checks each line against the edition's rules and marks any field it cannot verify. It never inserts a field you did not provide.",
+      "items": [
+        {
+          "title": "Book: Rachel Carson, Silent Spring",
+          "body": "16th note: Rachel Carson, *Silent Spring* (Boston: Houghton Mifflin, 1962), 12.\n\n16th bibliography: Carson, Rachel. *Silent Spring*. Boston: Houghton Mifflin, 1962.\n\n17th note: Rachel Carson, *Silent Spring* (Boston: Houghton Mifflin, 1962), 12.\n\n17th bibliography: Carson, Rachel. *Silent Spring*. Houghton Mifflin, 1962.\n\nThe note is identical in both editions. In the bibliography, the 17th edition drops 'Boston:' because Boston is a well-known publishing city. A likely mistake is carrying the 16th edition's place over to a 17th bibliography entry — the tool does not add a place you did not provide."
+        },
+        {
+          "title": "Journal article: Garrett Hardin, The Tragedy of the Commons",
+          "body": "16th note: Garrett Hardin, 'The Tragedy of the Commons,' *Science* 162, no. 3859 (1968): 1243–1248.\n\n16th bibliography: Hardin, Garrett. 'The Tragedy of the Commons.' *Science* 162, no. 3859 (1968): 1243–1248.\n\n17th note: Garrett Hardin, 'The Tragedy of the Commons,' *Science* 162, no. 3859 (1968): 1243–1248.\n\n17th bibliography: Hardin, Garrett. 'The Tragedy of the Commons.' *Science* 162, no. 3859 (1968): 1243–1248.\n\nThe article is identical in both editions. For a journal article, the 17th edition's changes do not alter the citation."
+        }
+      ]
+    },
+    {
+      "id": "notes-bibliography-vs-author-date",
+      "title": "Notes-bibliography vs author-date: what differs across editions",
+      "body": "The two systems cite differently, and the 17th edition's changes touch them differently. Here is what matters in each. If you're deciding between the two systems for your assignment, see [the in-text citation guide](/chicago-in-text-citation/).",
+      "items": [
+        {
+          "title": "In notes-bibliography",
+          "body": "The footnote in both editions includes the place of publication. The bibliography entry in the 16th includes it; in the 17th it drops it for well-known publishing cities. So in the 17th, your footnote and bibliography entry will not match on this field — that is correct, not a mistake."
+        },
+        {
+          "title": "In author-date",
+          "body": "In-text citations never included the place of publication, in either edition. The reference list entry follows the bibliography rule: the 16th includes the place, the 17th drops it for well-known cities. The change hits the reference list, not the in-text citation."
+        },
+        {
+          "title": "Ibid. is gone from notes",
+          "body": "The 16th allowed 'Ibid.' for a repeated source in consecutive footnotes. The 17th removes it. Use a shortened citation instead: Author, Short Title, page. This change applies only to notes-bibliography; author-date never used Ibid."
+        }
+      ]
+    },
+    {
+      "id": "grade-vs-style",
+      "title": "What affects a grade vs what is just style",
+      "body": "Some changes can cost you points if you cite with the wrong edition. Others are details that matter in print but not in a graded bibliography. Here is the split.",
+      "items": [
+        {
+          "title": "Likely to cost points: the place of publication",
+          "body": "If your course requires the 17th edition and you include a place in a bibliography entry for a well-known city, it is wrong. It is a one-word deletion to fix. This is the change most likely to show up in graded work."
+        },
+        {
+          "title": "Likely to cost points: the removal of Ibid.",
+          "body": "If your course requires the 17th edition and you use 'Ibid.' for a repeated source, it is wrong. Use the shortened citation form instead. It is easy to spot and easy to fix."
+        },
+        {
+          "title": "Style detail: abbreviations and numbers",
+          "body": "Updated abbreviation lists and refined numeral guidance rarely cost points in a graded bibliography, but they matter in a published paper or a closely read thesis."
+        },
+        {
+          "title": "Style detail: personal and place name spelling",
+          "body": "Follow the person's own preferred form and give place names in their local form. A reviewer might note it, but it is not usually a points deduction."
+        }
+      ]
+    },
+    {
+      "id": "confirm-edition",
+      "title": "How to confirm which edition your course or journal requires",
+      "body": "Before you cite, confirm the edition. Here is a short checklist. If you're choosing between citation tools, see [the Chicago citation generator comparison](/chicago-citation-generator-comparison/).",
+      "items": [
+        {
+          "title": "Check the syllabus or assignment sheet",
+          "body": "Many specify the Chicago edition in the formatting requirements."
+        },
+        {
+          "title": "Check the journal's author guidelines",
+          "body": "Many state the edition in the submission instructions."
+        },
+        {
+          "title": "Ask the instructor or editor if the syllabus is silent",
+          "body": "Better to ask than to guess."
+        },
+        {
+          "title": "Set the edition in the tool before you generate",
+          "body": "The tool marks the version on each output line, so you can see which edition produced the citation."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the 17th edition change how I cite a website?",
+      "answer": "The structure of a website citation is the same in both editions: author, title of the page, site name, publication date, URL. The 17th edition adds two related points: for a journal article with a DOI, cite the DOI rather than the URL, and add an access date only for material that is likely to change. The tool marks any field it cannot verify rather than guessing."
+    },
+    {
+      "question": "What if my source has no publication date?",
+      "answer": "Both editions handle this the same way: use 'n.d.' for no date. The tool marks the date field as missing rather than inventing one. In the author-date system, the in-text citation uses 'n.d.' in place of the year."
+    },
+    {
+      "question": "Is this site affiliated with the University of Chicago Press?",
+      "answer": "No. Chicagocitation is an independent tool. It is not affiliated with, endorsed by, or connected to the University of Chicago Press, which publishes the Chicago Manual of Style. The tool follows the published rules but is not the official source."
+    }
+  ]
+}

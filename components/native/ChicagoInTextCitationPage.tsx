@@ -45,6 +45,22 @@ export default function ChicagoInTextCitationPage({
 
           <ContentSections sections={sections} />
 
+          <section
+            className="cc-section cc-section--tight"
+            aria-labelledby="intext-editions"
+          >
+            <h2 id="intext-editions" className="cc-prose-title">
+              Editions
+            </h2>
+            <p className="cc-prose">
+              Wondering what actually changed between the Chicago editions?{" "}
+              <a href="/chicago-17th-vs-16th-edition/" data-prose-link="">
+                See Chicago 17th vs 16th Edition
+              </a>
+              .
+            </p>
+          </section>
+
           <Faq faq={content.faq ?? []} />
         </div>
       </main>

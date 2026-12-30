@@ -277,6 +277,17 @@
       "navLabel": "In-Text Citation",
       "lastModified": "2026-12-27",
       "canonical": "/chicago-in-text-citation/"
+    },
+    {
+      "path": "/chicago-17th-vs-16th-edition/",
+      "contentKey": "chicago-17th-vs-16th-edition",
+      "role": "compare",
+      "title": "Chicago 17th vs 16th Edition: What Changed for Citations",
+      "description": "See what changed in Chicago 17th vs 16th edition for footnotes, bibliographies, author-date citations — author names, titles, dates, places, and more.",
+      "index": true,
+      "navLabel": "17th vs 16th Edition",
+      "lastModified": "2026-12-30",
+      "canonical": "/chicago-17th-vs-16th-edition/"
     }
   ],
   "nav": [
@@ -295,6 +306,10 @@
     {
       "label": "In-Text Citation",
       "href": "/chicago-in-text-citation/"
+    },
+    {
+      "label": "17th vs 16th Edition",
+      "href": "/chicago-17th-vs-16th-edition/"
     }
   ],
   "navGroups": [],
@@ -1568,6 +1583,10 @@
         {
           "label": "Chicago citation generator comparison",
           "href": "/chicago-citation-generator-comparison/"
+        },
+        {
+          "label": "Chicago 17th vs 16th Edition",
+          "href": "/chicago-17th-vs-16th-edition/"
         }
       ]
     },

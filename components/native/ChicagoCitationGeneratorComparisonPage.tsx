@@ -62,7 +62,12 @@ export default function ChicagoCitationGeneratorComparisonPage({
             </h2>
             <p className="cc-prose">
               The generator is on the home page — paste one source and read the footnote and
-              bibliography entry with the rule basis beside it.
+              bibliography entry with the rule basis beside it. Wondering what changed between
+              the editions?{" "}
+              <a href="/chicago-17th-vs-16th-edition/" data-prose-link="">
+                See Chicago 17th vs 16th Edition
+              </a>
+              .
             </p>
             <div className="cc-closing__ctas">
               <a className="cc-btn cc-btn--primary" href="/#tool">
