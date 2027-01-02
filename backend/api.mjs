@@ -265,9 +265,20 @@ async function handle(request, env, ctx) {
   // POST /api/_site/events — the site's own analytics events (never the funnel names).
   if (url.pathname === "/api/_site/events" && method === "POST") {
     const body = await request.json().catch(() => null);
-    const forbidden = ["checkout_started", "checkout_completed", "purchase", "refund"];
+    const forbidden = [
+      "checkout_started",
+      "checkout_completed",
+      "purchase",
+      "refund",
+      "paid_task",
+      "checkout_expired",
+      "payment_failed",
+    ];
     if (!body || typeof body.name !== "string" || forbidden.includes(body.name)) {
       return errorBody("forbidden_name", 400);
+    }
+    if (!db) {
+      return errorBody("database_unavailable", 503);
     }
     await insertEvent(db, { name: body.name, path: body.path ?? "/", props: body.props ?? {}, sid: body.sid, aggregate: true });
     return json({ ok: true });

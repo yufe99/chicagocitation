@@ -22,7 +22,7 @@
     {
       "id": "four-tools-at-a-glance",
       "title": "The four tools at a glance",
-      "body": "The deciding differences are format coverage, what each output contains, rule annotation, free limits, and automatic metadata lookup. Each tool's facts live in one row here; the sections below add the judgment.",
+      "body": "If you are searching for a chicago citation generator vs zotero scribbr or citewrite comparison, the deciding differences are format coverage, what each output contains, rule annotation, free limits, and automatic metadata lookup. Each tool's facts live in one row here; the sections below add the judgment.",
       "items": [
         {
           "title": "Chicagocitation",
@@ -45,7 +45,7 @@
     {
       "id": "zotero",
       "title": "Zotero: the tool for building a reference library",
-      "body": "Zotero is the strongest pick here for managing references across a whole project, and the weakest for a single citation before a deadline.",
+      "body": "Zotero is the strongest pick here for managing references across a whole project, and the weakest for a single citation before a deadline. Any chicago citation generator vs zotero scribbr comparison should start from that split.",
       "items": [
         {
           "title": "Collect as you go",
@@ -68,7 +68,7 @@
     {
       "id": "scribbr",
       "title": "Scribbr: proofreading on top of a generator",
-      "body": "Scribbr pairs a free Chicago generator with a paid human editing and proofreading service. The generator is convenient; the service is the expensive part.",
+      "body": "Scribbr pairs a free Chicago generator with a paid human editing and proofreading service. The generator is convenient; the service is the expensive part. In a chicago citation generator vs zotero scribbr comparison, Scribbr is the one that adds a human reader.",
       "items": [
         {
           "title": "Autocite finds the source",
@@ -91,7 +91,7 @@
     {
       "id": "citewrite-generic",
       "title": "Citewrite and generic generators: quick, but silent",
-      "body": "Citewrite and similar one-field generators are the fastest way to get a string, and the least informative about what the string is doing.",
+      "body": "Citewrite and similar one-field generators are the fastest way to get a string, and the least informative about what the string is doing. A chicago citation generator vs zotero scribbr comparison often leaves this group out, though it is the quickest of the four to start.",
       "items": [
         {
           "title": "Quick to start",
@@ -119,7 +119,7 @@
     {
       "id": "recommendation",
       "title": "Which tool fits your path",
-      "body": "Three common situations, three different answers. Match the tool to the work. If you are still choosing between notes-bibliography and author-date, the [in-text citation guide](/chicago-in-text-citation/) walks through the difference.",
+      "body": "Three common situations, three different answers. Match the tool to the work. A chicago citation generator vs zotero scribbr comparison is easiest to settle once the task is clear. If you are still choosing between notes-bibliography and author-date, the [in-text citation guide](/chicago-in-text-citation/) walks through the difference.",
       "items": [
         {
           "title": "One citation before a deadline",
@@ -134,12 +134,139 @@
           "body": "Use Scribbr's proofreading and editing service. The generator alone will format a reference list, but the paid service adds a human check on wording. If the draft only needs its citations formatted, the generator is enough."
         }
       ]
+    },
+    {
+      "id": "chicago-editions",
+      "title": "Which Chicago edition each tool formats",
+      "body": "A tool that formats only one of the four combinations can still look right on the surface and still hand you a line that fails your assignment. Edition coverage decides more than feature count in any chicago citation generator vs zotero scribbr comparison. Before comparing features, check which edition and which system each tool lets you choose.",
+      "items": [
+        {
+          "title": "Chicagocitation",
+          "body": "Both systems and both editions are selectable before you generate. Each output line is labelled with the rule it follows and the edition it belongs to, so a footnote for the 17th edition and one for the 16th are distinguishable at a glance. The [edition comparison](/chicago-17th-vs-16th-edition/) sets out where the rules diverge, including the place of publication in bibliography entries and the removal of Ibid."
+        },
+        {
+          "title": "Zotero",
+          "body": "Formatting comes from a style file, and the Chicago style files exist for both editions and both systems. Which one you get depends on the style you pick in the document preferences, so check that the selected style matches the edition your course or journal names. Zotero does not annotate the rule behind a line; it applies the style and moves on."
+        },
+        {
+          "title": "Scribbr",
+          "body": "The generator targets the 17th edition, in notes-bibliography and author-date. If your assignment still asks for the 16th, the output will need manual correction, particularly in bibliography entries for books published in well-known cities."
+        },
+        {
+          "title": "Citewrite and generic generators",
+          "body": "Typically a single system and a single edition, often unstated on the page. That is fine when you only need a rough string to paste into notes, and risky when the citation is graded against a specified edition."
+        },
+        {
+          "title": "Why the edition matters for a grade",
+          "body": "Most courses specify one edition in the syllabus or assignment sheet, and journals state theirs in the author guidelines. A line formatted to the wrong edition is still marked wrong even when every field is correct, so choose the edition first and the tool second."
+        }
+      ]
+    },
+    {
+      "id": "missing-fields",
+      "title": "What each tool does when a field is missing",
+      "body": "What a tool does with the gap tells you how much checking you will have to do afterwards. This is where a chicago citation generator vs zotero scribbr comparison shows most clearly.",
+      "items": [
+        {
+          "title": "Chicagocitation",
+          "body": "A field you leave empty is written as the literal word missing rather than guessed, and the line is marked so you can see it needs attention. The reasoning is simple: a wrong author or an invented date is harder to catch than an obvious blank. Fill the field in the source details and generate again."
+        },
+        {
+          "title": "Zotero",
+          "body": "It stores whatever the connector captured. Missing fields stay empty in the item record and often drop out of the rendered bibliography without a warning, which is why a read-through of the final list is still necessary."
+        },
+        {
+          "title": "Scribbr",
+          "body": "The Autocite lookup fills the record from a DOI, ISBN, URL or title. When the lookup succeeds the fields are usually complete; when it fails, you type them yourself and the result depends on your own input."
+        },
+        {
+          "title": "Citewrite and generic generators",
+          "body": "Often either omits the missing element silently or fills it with a placeholder such as n.d. for no date. Neither behaviour tells you that the citation is incomplete."
+        },
+        {
+          "title": "A practical habit",
+          "body": "Note the author, title, publisher, place if your edition asks for it, year, and page range while the source is in front of you. Five seconds at the desk saves a return trip to the library catalogue later."
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "title": "Where your text goes",
+      "body": "The three tools differ in what leaves your browser. Where the details travel is the part of a chicago citation generator vs zotero scribbr comparison that most write-ups skip.",
+      "items": [
+        {
+          "title": "Chicagocitation on the free tier",
+          "body": "Formatting runs in your browser. The details you type stay on your device and nothing is uploaded. Automatic metadata lookup by DOI, ISBN or URL is the feature that needs a server, and that is why it sits on the paid plans; the [pricing page](/pricing/) spells out what each tier includes."
+        },
+        {
+          "title": "Zotero",
+          "body": "Your library lives on your computer. Sync, if you switch it on, copies the library to Zotero's servers under your account; leave it off and nothing leaves the machine."
+        },
+        {
+          "title": "Scribbr",
+          "body": "The generator runs on their servers, so the details you enter are sent to them. That is the trade for Autocite's automatic lookup, and it is covered by their privacy policy."
+        },
+        {
+          "title": "What to do with sensitive material",
+          "body": "For unpublished or confidential sources, use a tool that formats locally, and keep a copy of the finished lines in your own notes."
+        }
+      ]
+    },
+    {
+      "id": "checking",
+      "title": "How to check a citation before you submit",
+      "body": "Whichever tool produced the line, a short check catches almost every error. That is true whichever side of a chicago citation generator vs zotero scribbr comparison you land on. Run through these steps once per source type and the rest of the list goes quickly.",
+      "items": [
+        {
+          "title": "Read the footnote aloud",
+          "body": "The punctuation is easier to hear than to see. A missing comma between publisher and year, or a period where a comma belongs, usually shows up when you read the line out."
+        },
+        {
+          "title": "Compare the footnote with the bibliography entry",
+          "body": "They are built from the same fields but punctuated differently, and in the 17th edition a bibliography entry for a book omits the place of publication while the note keeps it. That difference is correct."
+        },
+        {
+          "title": "Check every italic and quotation mark",
+          "body": "Book and journal titles are italic; article titles and chapter titles sit in quotation marks. A stray quotation mark around a book title is the most common formatting slip."
+        },
+        {
+          "title": "Confirm the page you cite",
+          "body": "The locator belongs after the year in a note, separated by a comma. If you read the passage on a particular page, that number is what goes in."
+        },
+        {
+          "title": "Check the edition label",
+          "body": "Chicagocitation prints the edition and rule under each line. If the label says 16th and your syllabus says 17th, switch the setting and regenerate rather than editing by hand."
+        }
+      ]
+    },
+    {
+      "id": "costs",
+      "title": "What each tool costs in practice",
+      "body": "The differences appear when you need more than one citation, automatic lookup, or a human check. A chicago citation generator vs zotero scribbr comparison is about cost as much as features.",
+      "items": [
+        {
+          "title": "Chicagocitation",
+          "body": "The generator is free, with no account and no card. The paid tiers exist for automatic metadata lookup by DOI, ISBN or URL and for saving reference lists between visits; the [pricing page](/pricing/) lists the amounts and what each tier covers."
+        },
+        {
+          "title": "Zotero",
+          "body": "Free and open source. Costs, if any, come from storage for optional sync above the free allowance, not from the citation features."
+        },
+        {
+          "title": "Scribbr",
+          "body": "The generator is free. Proofreading and editing are a paid service priced per document, and the price reflects a human reading the draft."
+        },
+        {
+          "title": "Citewrite and generic generators",
+          "body": "Usually free with ads or a limit on how many citations you can make in a session. That is enough for one deadline and thin for a whole bibliography."
+        }
+      ]
     }
   ],
   "faq": [
     {
       "question": "Is my data uploaded when I use Chicagocitation?",
-      "answer": "On the free tier, no file leaves your device — the formatting runs entirely in your browser. The paid tiers send your input to the site's server for automatic metadata lookup. The distinction is spelled out on the [pricing page](/pricing/)."
+      "answer": "On the free tier, no file leaves your device — the formatting runs entirely in your browser. The paid tiers send your input to the site's server for automatic metadata lookup. The distinction is spelled out on the [pricing page](/pricing/). A chicago citation generator vs zotero scribbr comparison comes down to where the citation details are processed, and this page lays that out."
     },
     {
       "question": "Can I use Zotero and Chicagocitation together?",
@@ -148,6 +275,26 @@
     {
       "question": "Which Chicago edition should I use?",
       "answer": "Your course or journal will specify the edition. The [edition comparison](/chicago-17th-vs-16th-edition/) shows where the rules changed between the 16th and 17th editions, so you can tell which one your instructor expects."
+    },
+    {
+      "question": "Do these tools work for author-date as well as footnotes?",
+      "answer": "Chicagocitation supports both systems and prints the in-text citation plus the reference line for author-date. Zotero's Chicago style files cover both systems. Scribbr's generator covers both. A generic string generator often handles only notes-bibliography; check before relying on it. The [in-text citation guide](/chicago-in-text-citation/) explains the difference."
+    },
+    {
+      "question": "Can I import an existing bibliography?",
+      "answer": "Zotero is the tool built for that: it imports from other reference managers, from BibTeX and RIS files, and from a folder of PDFs. Chicagocitation formats one source at a time and does not manage a library, which is why it is quicker for a single citation and not a replacement for a reference manager."
+    },
+    {
+      "question": "Which tool should I use if my source is a web page?",
+      "answer": "Any of them can format a web page. Give the author if one is named, the page title, the site name, the publication or revision date, and the URL. In Chicago, web sources also take an access date; Chicagocitation marks a missing field rather than guessing the date, so copy the date from the page itself."
+    },
+    {
+      "question": "Is a citation generator allowed in academic work?",
+      "answer": "Using a tool to format a citation is normal practice, the same as using a reference manager. The details still have to be accurate and the style has to match what your course requires. Check your institution's academic integrity policy if you are unsure; none of the tools here writes your argument for you."
+    },
+    {
+      "question": "What happens to the lines I generate here?",
+      "answer": "On the free tier the formatting runs in your browser, so nothing you type is uploaded, and no account is needed. You copy the footnote and the bibliography entry and paste them into your document."
     }
   ]
 }

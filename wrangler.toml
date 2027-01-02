@@ -10,6 +10,11 @@ SHIPSITE_INDEXNOW_KEY = "f5c2a28fb8058ee0a39d78140b25c043"
 [env.preview]
 SHIPSITE_ENVIRONMENT = "preview"
 
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "chicagocitation-preview"
+database_id = "54dfc8cb-21af-4daf-9be8-50046ae20cc9"
+
 [env.preview.vars]
 SHIPSITE_PROJECT_ID = "prj_924f5f8a-2e4"
 NEXT_PUBLIC_SITE_URL = "https://chicagocitation-preview.workers.dev"
@@ -17,6 +22,11 @@ SHIPSITE_INDEXNOW_KEY = "f5c2a28fb8058ee0a39d78140b25c043"
 
 [env.production]
 SHIPSITE_ENVIRONMENT = "production"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "chicagocitation-production"
+database_id = "b048fcdc-aeb8-458c-8f02-f3b95852d7ff"
 
 [env.production.vars]
 SHIPSITE_PROJECT_ID = "prj_924f5f8a-2e4"
