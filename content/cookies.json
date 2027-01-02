@@ -1,0 +1,60 @@
+{
+  "title": "Cookies — Chicagocitation",
+  "description": "How Chicagocitation uses cookies and analytics, what each one does, and how to change your consent in your browser.",
+  "h1": "Cookies",
+  "heroText": "Chicagocitation runs on your device, and this page explains what the site stores in your browser, why, and how to turn it off. The short version: the free citation tool works with analytics storage blocked, and nothing you type into it is sent anywhere.",
+  "ctas": [
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-site-stores",
+      "title": "What this site stores in your browser",
+      "body": "Two kinds of cookie are used, and they do different jobs.",
+      "items": [
+        {
+          "title": "Strictly necessary",
+          "body": "These keep the site working: they record the consent choice you make, and for a paying customer they keep the signed-in plan session alive between visits. Without them the site cannot run correctly, which is why they cannot be switched off."
+        }
+      ]
+    },
+    {
+      "id": "how-to-control-cookies",
+      "title": "How to change your choice",
+      "body": "You can change your mind at any time, and your browser can block cookies for this site entirely.",
+      "steps": [
+        {
+          "title": "Clear cookies for this site in your browser",
+          "body": "Every major browser lets you review and delete cookies for a single site. Find the site in your browser's privacy or site settings, remove its cookies, then reload the page and choose again."
+        },
+        {
+          "title": "Block third-party cookies",
+          "body": "Your browser's privacy settings can block cookies from third-party sources. The citation tool on this site is unaffected: it formats what you type on your own device."
+        },
+        {
+          "title": "Check what your browser is holding",
+          "body": "Your browser's own settings page lists the cookies and local storage for every site you have visited, including this one, along with when each one expires."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need cookies to use the Chicago citation generator?",
+      "answer": "No. The free tool runs on your own device and the citation result is produced there. Analytics cookies are optional, and the site stays usable if you decline them or block cookies outright."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookies — Chicagocitation",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Chicagocitation"
+    }
+  }
+}

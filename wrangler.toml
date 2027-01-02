@@ -1,0 +1,24 @@
+name = "chicagocitation"
+main = "worker.mjs"
+compatibility_date = "2024-12-01"
+
+[vars]
+SHIPSITE_PROJECT_ID = "prj_924f5f8a-2e4"
+NEXT_PUBLIC_SITE_URL = "https://chicagocitation.workers.dev"
+SHIPSITE_INDEXNOW_KEY = "f5c2a28fb8058ee0a39d78140b25c043"
+
+[env.preview]
+SHIPSITE_ENVIRONMENT = "preview"
+
+[env.preview.vars]
+SHIPSITE_PROJECT_ID = "prj_924f5f8a-2e4"
+NEXT_PUBLIC_SITE_URL = "https://chicagocitation-preview.workers.dev"
+SHIPSITE_INDEXNOW_KEY = "f5c2a28fb8058ee0a39d78140b25c043"
+
+[env.production]
+SHIPSITE_ENVIRONMENT = "production"
+
+[env.production.vars]
+SHIPSITE_PROJECT_ID = "prj_924f5f8a-2e4"
+NEXT_PUBLIC_SITE_URL = "https://chicagocitation.workers.dev"
+SHIPSITE_INDEXNOW_KEY = "f5c2a28fb8058ee0a39d78140b25c043"

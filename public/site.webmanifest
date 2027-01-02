@@ -1,0 +1,16 @@
+{
+  "name": "Chicagocitation",
+  "short_name": "Chicagocitation",
+  "description": "Honest Chicago citations in your browser: both systems, 16th or 17th edition, missing fields marked, rule basis shown. Free, no sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f2f4f3",
+  "theme_color": "#f2f4f3",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

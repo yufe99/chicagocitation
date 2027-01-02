@@ -1,0 +1,26 @@
+{
+  "available": [
+    "/images/pexels-books-stack-study.jpg",
+    "/images/pexels-person-writing-notes.jpg",
+    "/images/vision-manifest.json",
+    "/images/entities/nb-book.svg",
+    "/images/entities/nb-journal.svg",
+    "/images/entities/nb-web.svg",
+    "/images/entities/plan-free.svg",
+    "/images/entities/plan-pro.svg",
+    "/images/entities/plan-pro-annual.svg",
+    "/images/entities/plan-pro-plus.svg",
+    "/images/entities/plan-pro-plus-annual.svg",
+    "/images/entities/cmp-lookups.svg",
+    "/images/entities/cmp-lists.svg",
+    "/images/entities/cmp-batch.svg",
+    "/images/entities/cmp-export.svg",
+    "/images/entities/cmp-manual.svg",
+    "/images/entities/chicagocitation-row.svg",
+    "/images/entities/zotero-row.svg",
+    "/images/entities/scribbr-row.svg",
+    "/images/entities/citationsy-row.svg",
+    "/images/entities/ccg-row.svg"
+  ],
+  "missing": []
+}

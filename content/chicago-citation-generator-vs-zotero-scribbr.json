@@ -1,0 +1,153 @@
+{
+  "title": "Chicago Citation Generator vs Zotero, Scribbr & Citewrite",
+  "description": "Compare Chicagocitation, Zotero, Scribbr and Citewrite for Chicago citations: coverage, footnotes, free limits, metadata lookup, and which fits your task.",
+  "h1": "Chicago Citation Generator vs Zotero, Scribbr and Citewrite",
+  "heroText": "Chicagocitation does one job: turn a source into a Chicago footnote and a bibliography line, free, on your own device, with the rule behind each line marked. Zotero manages a whole research library. Scribbr adds human proofreading. Citewrite just returns a string. Match the tool to the work in front of you — and if that work is one citation before a deadline, start here.",
+  "ctas": [
+    {
+      "label": "Open the free Chicago citation generator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the Chicago in-text citation guide",
+      "href": "/chicago-in-text-citation/"
+    },
+    {
+      "label": "Compare the 16th and 17th editions",
+      "href": "/chicago-17th-vs-16th-edition/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "four-tools-at-a-glance",
+      "title": "The four tools at a glance",
+      "body": "The deciding differences are format coverage, what each output contains, rule annotation, free limits, and automatic metadata lookup. Each tool's facts live in one row here; the sections below add the judgment.",
+      "items": [
+        {
+          "title": "Chicagocitation",
+          "body": "**Format coverage:** Chicago only — notes-bibliography and author-date, 16th and 17th editions. **Output:** one footnote plus one bibliography line, or one in-text citation plus one reference line. **Rule annotation:** each line carries the rule and edition it follows. **Free limits:** full formatting on your own device, no sign-up, no account. **Metadata lookup:** typed fields on the free tier; automatic lookup on the paid tiers."
+        },
+        {
+          "title": "Zotero",
+          "body": "**Format coverage:** over 9,000 citation styles, including Chicago. **Output:** a stored reference and a bibliography inserted into Word, LibreOffice or Google Docs. **Rule annotation:** applies a style; it does not annotate rule-by-rule. **Free limits:** free and open source, with optional sync to an account. **Metadata lookup:** senses pages you browse and pulls the details in."
+        },
+        {
+          "title": "Scribbr",
+          "body": "**Format coverage:** Chicago 17th edition, notes-bibliography and author-date. **Output:** a reference list, exportable to Bib(La)TeX and Word, sortable and groupable. **Rule annotation:** the generator returns the list without a rule-by-rule note. **Free limits:** the generator is free to use; the human proofreading and editing service is the paid, higher-price product. **Metadata lookup:** Autocite by title, URL, DOI or ISBN."
+        },
+        {
+          "title": "Citewrite and generic generators",
+          "body": "**Format coverage:** Chicago in one system, usually notes-bibliography. **Output:** a citation string, no library, no list. **Rule annotation:** none — you get the string, not the rule. **Free limits:** quick to start, no install or account. **Metadata lookup:** often none; you type the fields by hand."
+        }
+      ]
+    },
+    {
+      "id": "zotero",
+      "title": "Zotero: the tool for building a reference library",
+      "body": "Zotero is the strongest pick here for managing references across a whole project, and the weakest for a single citation before a deadline.",
+      "items": [
+        {
+          "title": "Collect as you go",
+          "body": "You add references while you browse — the connector senses a book, article or page and pulls the details in. Notes, PDFs and tags go with each item."
+        },
+        {
+          "title": "Cite inside your editor",
+          "body": "The Word, LibreOffice and Google Docs plugins insert the citation and keep the bibliography in step as you write. Add a source, and the list updates."
+        },
+        {
+          "title": "Styles reflow",
+          "body": "When you switch style, the whole bibliography reflows. That is the point of a style engine, and it is why Zotero suits a long project better than a one-off form."
+        },
+        {
+          "title": "Where it is the wrong pick",
+          "body": "If you have one source and one deadline, installing a reference manager is slower than typing the details into a generator. Zotero also will not tell you which Chicago rule produced each line, and its Chicago output is only as good as the style file it applies."
+        }
+      ]
+    },
+    {
+      "id": "scribbr",
+      "title": "Scribbr: proofreading on top of a generator",
+      "body": "Scribbr pairs a free Chicago generator with a paid human editing and proofreading service. The generator is convenient; the service is the expensive part.",
+      "items": [
+        {
+          "title": "Autocite finds the source",
+          "body": "Type a title, URL, DOI or ISBN and Scribbr pulls the details in. That is the fastest metadata lookup of the four tools."
+        },
+        {
+          "title": "The generator is free; the service is not",
+          "body": "Scribbr's Chicago generator itself is free to use. Its proofreading and editing service is paid, with a starting price well above what a citation check needs and a turnaround measured in days, not seconds."
+        },
+        {
+          "title": "Best for a finished draft",
+          "body": "If your writing is done and you want a human to check the wording, Scribbr is the pick. It is not built for checking one citation against a rule — the generator returns the list without a rule-by-rule note."
+        },
+        {
+          "title": "Where it is the wrong pick",
+          "body": "If you only need a citation string, paying for human proofreading is more than the job requires. If you need both the citation and the rule it follows, Scribbr's generator does not annotate."
+        }
+      ]
+    },
+    {
+      "id": "citewrite-generic",
+      "title": "Citewrite and generic generators: quick, but silent",
+      "body": "Citewrite and similar one-field generators are the fastest way to get a string, and the least informative about what the string is doing.",
+      "items": [
+        {
+          "title": "Quick to start",
+          "body": "No install, no account, no learning curve. Type the fields, press generate, copy the string."
+        },
+        {
+          "title": "Only a string",
+          "body": "You get a citation with no library, no list, no export. The output does not carry the rule behind it."
+        },
+        {
+          "title": "No rule annotation",
+          "body": "If a field is missing, a generic generator either guesses or silently omits it. Chicagocitation marks the missing field and states the rule and edition instead."
+        },
+        {
+          "title": "Where it is the wrong pick",
+          "body": "If you want to learn why a citation looks the way it does, or if a source has a missing publisher or page range, a string-only generator will not help. It also will not keep a bibliography or reflow when you switch systems."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "The same book, four outputs",
+      "body": "Take one book — author, title, publisher, year — and run it through each tool. The differences show up in the same places: the rule annotation. Before you generate, confirm the author's name, title, publisher and year are complete — a missing publisher or page range is a common reason a citation comes back with a gap. Chicagocitation marks a missing field and states the rule and edition instead of guessing. For a source with several editors, a translated title and a locator, expect to adjust the wording before you submit it."
+    },
+    {
+      "id": "recommendation",
+      "title": "Which tool fits your path",
+      "body": "Three common situations, three different answers. Match the tool to the work. If you are still choosing between notes-bibliography and author-date, the [in-text citation guide](/chicago-in-text-citation/) walks through the difference.",
+      "items": [
+        {
+          "title": "One citation before a deadline",
+          "body": "Use Chicagocitation. Type the fields, get two pasteable lines, and if a field is missing it is marked, not invented. For the differences between the 16th and 17th editions, see the [edition comparison](/chicago-17th-vs-16th-edition/)."
+        },
+        {
+          "title": "Writing a thesis with a literature library",
+          "body": "Use Zotero. Collect references as you browse, cite inside Word, LibreOffice or Google Docs, and let the bibliography reflow when you switch style. When you need a single Chicago citation checked against the rulebook, come back to Chicagocitation for the annotation."
+        },
+        {
+          "title": "Polishing a finished draft",
+          "body": "Use Scribbr's proofreading and editing service. The generator alone will format a reference list, but the paid service adds a human check on wording. If the draft only needs its citations formatted, the generator is enough."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is my data uploaded when I use Chicagocitation?",
+      "answer": "On the free tier, no file leaves your device — the formatting runs entirely in your browser. The paid tiers send your input to the site's server for automatic metadata lookup. The distinction is spelled out on the [pricing page](/pricing/)."
+    },
+    {
+      "question": "Can I use Zotero and Chicagocitation together?",
+      "answer": "Yes. Keep your library in Zotero and use Chicagocitation when you need a single citation checked against the rulebook. The two tools do different jobs — one manages references, the other formats and annotates one citation."
+    },
+    {
+      "question": "Which Chicago edition should I use?",
+      "answer": "Your course or journal will specify the edition. The [edition comparison](/chicago-17th-vs-16th-edition/) shows where the rules changed between the 16th and 17th editions, so you can tell which one your instructor expects."
+    }
+  ]
+}
