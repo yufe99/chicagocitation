@@ -6,7 +6,7 @@
 
 import { planAnswer, tierForCookies, usedQuota, consumeQuota, insertContact, insertEvent, grantEntitlement, orderFor, sessionForToken } from "./db.mjs";
 import { googleConfig, startGoogle, callbackGoogle, me, logout } from "./auth.mjs";
-import { createCheckout, handleWebhook, customerTier } from "./pay.mjs";
+import { createCheckout, handleWebhook, customerTier, writeFunnelEvent, orderDigest, eventFlags } from "./pay.mjs";
 import { lookup } from "./metadata.mjs";
 import { formatCitation, ruleBasis } from "../lib/chicago.ts";
 
@@ -196,10 +196,66 @@ async function handle(request, env, ctx) {
       if (wantsJson(request)) return errorBody("auth_required", 401);
       return Response.redirect(target.href, 302);
     }
+    const planId = tier === "Pro" ? "pro" : tier === "Pro+" ? "pro_plus" : tier;
+    const siteVersion = String(env.SHIPSITE_EVENT_VERSION ?? "");
+    const MOMENTS = ["wait", "limit", "result", "export", "return", "page"];
+    const rawOffer = url.searchParams.get("offer");
+    const offer = rawOffer && /^[a-z0-9_\-]{1,40}$/i.test(rawOffer) ? rawOffer : billingPeriod;
+    const rawVariant = url.searchParams.get("variant");
+    const variant = rawVariant && /^[a-z0-9_\-]{1,40}$/i.test(rawVariant) ? rawVariant : "control";
+    const rawMoment = url.searchParams.get("moment");
+    const moment = rawMoment && MOMENTS.includes(rawMoment) ? rawMoment : "page";
+    const rawRef = url.searchParams.get("sfr");
+    const ref = rawRef && /^[0-9a-f]{16}$/i.test(rawRef) ? rawRef.toLowerCase() : undefined;
+    const attribution = { offer_id: offer, variant, moment, ...(ref ? { ref } : {}) };
+    const flags = eventFlags(request, env);
+    const metadata = {
+      shipsite_project_id: String(env.SHIPSITE_PROJECT_ID ?? ""),
+      shipsite_tier_id: planId,
+      shipsite_offer: offer,
+      shipsite_variant: variant,
+      shipsite_moment: moment,
+      ...(ref ? { shipsite_ref: ref } : {}),
+    };
     try {
-      const result = await createCheckout(env, { tier, billingPeriod, returnTo: url.searchParams.get("return_to") ?? "/" });
+      const result = await createCheckout(env, {
+        tier,
+        billingPeriod,
+        returnTo: url.searchParams.get("return_to") ?? "/",
+        metadata,
+      });
+      // Server-only funnel event, written once the provider checkout exists.
+      const opaqueId = String(result.order_id ?? result.id ?? result.checkout_id ?? result.checkout_url ?? "");
+      await writeFunnelEvent(db, {
+        name: "checkout_started",
+        props: {
+          path: "/api/pay/checkout",
+          plan_id: planId,
+          ...attribution,
+          order_id: orderDigest(opaqueId),
+          provider: "waffo",
+          ...(siteVersion ? { site_version_id: siteVersion } : {}),
+          ...flags,
+        },
+      });
       return Response.redirect(result.checkout_url, 302);
     } catch (error) {
+      await writeFunnelEvent(db, {
+        name: "checkout_error",
+        props: {
+          path: "/api/pay/checkout",
+          plan_id: planId,
+          ...attribution,
+          reason:
+            error.code === "unknown_tier"
+              ? "invalid_plan"
+              : error.code === "timeout" || error.code === "network"
+                ? "timeout_or_network"
+                : "other",
+          ...(siteVersion ? { site_version_id: siteVersion } : {}),
+          ...flags,
+        },
+      });
       if (error.code === "payment_not_connected") return errorBody("payment_not_connected", 503);
       if (error.code === "provider_error") return errorBody("provider_error", 502);
       if (error.code === "unknown_tier") return errorBody("unknown_tier", 400);
@@ -262,14 +318,35 @@ async function handle(request, env, ctx) {
     return json({ ok: true, messageId });
   }
 
-  // POST /api/_site/events — the site's own analytics events (never the funnel names).
+  // POST /api/_site/events — the site's own analytics events. The server-only
+  // funnel names (written by this Worker into shipsite_events) are refused
+  // here: a page can never report them.
   if (url.pathname === "/api/_site/events" && method === "POST") {
     const body = await request.json().catch(() => null);
-    const forbidden = ["checkout_started", "checkout_completed", "purchase", "refund"];
+    const forbidden = [
+      "checkout_started",
+      "checkout_completed",
+      "checkout_error",
+      "checkout_expired",
+      "purchase",
+      "refund",
+      "payment_failed",
+      "paid_task",
+      "webhook_event",
+    ];
     if (!body || typeof body.name !== "string" || forbidden.includes(body.name)) {
       return errorBody("forbidden_name", 400);
     }
-    await insertEvent(db, { name: body.name, path: body.path ?? "/", props: body.props ?? {}, sid: body.sid, aggregate: true });
+    if (!db) {
+      // No event storage bound: acknowledge the failure, never a false ok.
+      return errorBody("database_unavailable", 503);
+    }
+    try {
+      await insertEvent(db, { name: body.name, path: body.path ?? "/", props: body.props ?? {}, sid: body.sid, aggregate: true });
+    } catch (error) {
+      if (error?.code === "database_unavailable") return errorBody("database_unavailable", 503);
+      return errorBody("event_write_failed", 500);
+    }
     return json({ ok: true });
   }
 

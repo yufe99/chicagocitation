@@ -144,6 +144,11 @@ export async function insertContact(db, { path, name, email, message }) {
 
 /** One event row; the four Worker-written funnel names get their own id. */
 export async function insertEvent(db, { name, path, props = {}, sid = null, aggregate = false }) {
+  if (!db) {
+    const error = new Error("event storage is not bound");
+    error.code = "database_unavailable";
+    throw error;
+  }
   const id = eventId();
   await db
     .prepare(

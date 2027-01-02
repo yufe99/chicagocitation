@@ -10,6 +10,26 @@ const TIERS = {
 };
 const TIER_IDS = { Pro: "pro", "Pro+": "pro_plus" };
 
+/** Unpadded base64url SHA-256 digest of a provider's opaque checkout/order id. */
+export function orderDigest(value) {
+  if (value === undefined || value === null || value === "") return undefined;
+  return crypto
+    .createHash("sha256")
+    .update(String(value))
+    .digest("base64")
+    .replace(/\+/g, "-")
+    .replace(/\//g, "_")
+    .replace(/=+$/, "")
+    .slice(0, 80);
+}
+
+/** probe/test flags the measurement contract allows on server-only events. */
+export function eventFlags(request, env) {
+  const probe = request?.headers?.get?.("x-shipsite-probe") === "1";
+  const test = modeFor(env) === "test";
+  return { ...(probe ? { probe: 1 } : {}), ...(test ? { test: true } : {}) };
+}
+
 function waffoKeys(env, mode) {
   if (mode === "test") {
     return {
@@ -48,7 +68,7 @@ export async function customerTier(db, email) {
 }
 
 /** Creates the hosted checkout; throws payment_not_connected / provider_error. */
-export async function createCheckout(env, { tier, billingPeriod = "monthly", returnTo = "/", origin }) {
+export async function createCheckout(env, { tier, billingPeriod = "monthly", returnTo = "/", origin, metadata }) {
   const price = TIERS[tier];
   if (!price) {
     const error = new Error("unknown_tier");
@@ -82,6 +102,7 @@ export async function createCheckout(env, { tier, billingPeriod = "monthly", ret
       success_url: `${base}/api/pay/return?order=${encodeURIComponent(returnTo)}`,
       cancel_url: `${base}/pricing/`,
       customer: { email: "" },
+      ...(metadata && Object.keys(metadata).length ? { metadata } : {}),
     }),
   });
   const answer = await response.json().catch(() => null);
@@ -114,7 +135,7 @@ export async function writeFunnelEvent(db, { name, props, sid }) {
       `INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid, aggregate)
        VALUES (?, ?, ?, ?, ?, ?, 0)`
     )
-    .bind(`evs_${crypto.randomBytes(8).toString("hex")}`, name, props?.path ?? "/", JSON.stringify(props ?? {}), Date.now(), sid ?? null)
+    .bind(`evs_${crypto.randomBytes(8).toString("hex")}`, name, props?.path ?? "/", JSON.stringify(props ?? {}), new Date().toISOString(), sid ?? null)
     .run();
 }
 
@@ -161,10 +182,10 @@ export async function handleWebhook(request, env, db) {
   if (!eventId) return { status: 400, body: { error: "invalid_signature" } };
   if (db) {
     const seen = await db.prepare(`SELECT id FROM shipsite_events WHERE name = ? AND props LIKE ?`).bind("webhook_event", `%${eventId}%`).first();
-    if (seen) return { status: 409, body: { error: "duplicate_event" } };
+    if (seen) return { status: 200, body: { received: true, duplicate: true } };
     await db
       .prepare(`INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid, aggregate) VALUES (?, ?, ?, ?, ?, ?, 0)`)
-      .bind(`evs_${crypto.randomBytes(8).toString("hex")}`, "webhook_event", "/api/pay/webhook", JSON.stringify({ event_id: eventId }), Date.now(), null)
+      .bind(`evs_${crypto.randomBytes(8).toString("hex")}`, "webhook_event", "/api/pay/webhook", JSON.stringify({ event_id: eventId }), new Date().toISOString(), null)
       .run();
   }
   const type = String(payload?.type ?? "");
@@ -173,6 +194,15 @@ export async function handleWebhook(request, env, db) {
   const amountUsd = Number(data.amount_usd ?? data.amount ?? 0);
   const email = typeof data.customer?.email === "string" ? data.customer.email : null;
   const externalId = String(data.order_id ?? data.id ?? "");
+  const meta = data.metadata && typeof data.metadata === "object" ? data.metadata : payload?.metadata && typeof payload.metadata === "object" ? payload.metadata : {};
+  const orderDigestValue = orderDigest(externalId);
+  const attribution = {
+    ...(typeof meta.shipsite_offer === "string" ? { offer_id: meta.shipsite_offer } : {}),
+    ...(typeof meta.shipsite_variant === "string" ? { variant: meta.shipsite_variant } : {}),
+    ...(typeof meta.shipsite_moment === "string" ? { moment: meta.shipsite_moment } : {}),
+    ...(typeof meta.shipsite_ref === "string" ? { ref: meta.shipsite_ref } : {}),
+  };
+  const webhookFlags = { ...(modeFor(env) === "test" ? { test: true } : {}) };
   if (type === "purchase" || type === "plan_change") {
     if (db && tier && TIERS[tier]) {
       await db
@@ -186,13 +216,47 @@ export async function handleWebhook(request, env, db) {
       if (email) {
         await db.prepare(`UPDATE shipsite_sessions SET tier = ? WHERE user_email = ?`).bind(tier, email).run();
       }
-      await writeFunnelEvent(db, { name: "purchase", props: { path: "/api/pay/webhook", tier, amount_usd: amountUsd } });
+      await writeFunnelEvent(db, { name: "purchase", props: { path: "/api/pay/webhook", tier, amount_usd: amountUsd, ...(orderDigestValue ? { order_id: orderDigestValue } : {}), provider: "waffo", ...attribution, ...webhookFlags } });
+      if (externalId) {
+        const { results: completedRows } = await db
+          .prepare("SELECT props FROM shipsite_events WHERE name = 'checkout_completed'")
+          .all();
+        const already = completedRows.some((row) => {
+          try {
+            return orderDigestValue !== undefined && JSON.parse(row.props)?.order_id === orderDigestValue;
+          } catch {
+            return false;
+          }
+        });
+        if (!already) {
+          await writeFunnelEvent(db, {
+            name: "checkout_completed",
+            props: { path: "/api/pay/webhook", plan: tier, amount_usd: amountUsd, ...webhookFlags, ...(orderDigestValue ? { order_id: orderDigestValue } : {}), provider: "waffo" },
+          });
+        }
+      }
     }
   } else if (type === "refund") {
     if (db && externalId) {
       await db.prepare(`UPDATE orders SET status = 'refunded' WHERE external_id = ?`).bind(externalId).run();
       if (email) await db.prepare(`UPDATE shipsite_sessions SET tier = 'free' WHERE user_email = ?`).bind(email).run();
-      await writeFunnelEvent(db, { name: "refund", props: { path: "/api/pay/webhook", tier, amount_usd: amountUsd } });
+      const refundId = String(data.refund_id ?? "");
+      let duplicateRefund = false;
+      if (refundId) {
+        const { results: refundRows } = await db
+          .prepare("SELECT props FROM shipsite_events WHERE name = 'refund'")
+          .all();
+        duplicateRefund = refundRows.some((row) => {
+          try {
+            return JSON.parse(row.props)?.refund_id === refundId;
+          } catch {
+            return false;
+          }
+        });
+      }
+      if (!duplicateRefund) {
+        await writeFunnelEvent(db, { name: "refund", props: { path: "/api/pay/webhook", tier, amount_usd: amountUsd, ...(orderDigestValue ? { order_id: orderDigestValue } : {}), provider: "waffo", ...(refundId ? { refund_id: refundId } : {}), ...attribution, ...webhookFlags } });
+      }
     }
   }
   return { status: 200, body: { received: true } };
